@@ -35,8 +35,17 @@ struct SectionsScreen: View {
                     StateAndBindingScreen(section: section)
 
                 case "Section 12":
-//                    Section12aWeatherScreen(section: section)
+                    //                    Section12aWeatherScreen(section: section)
                     Section12bWeatherScreen(section: section)
+
+                //                case "Section 13":
+                case "Section 14":
+                    FormValidationScreen(title: section.name, section: section)
+                //                case "Section 15":
+                //                case "Section 16":
+                //                case "Section 17":
+                //                case "Section 18":
+                //                case "Section 19":
                 default: Text("Not Found - \(section.title)")
 
                 }
@@ -46,5 +55,7 @@ struct SectionsScreen: View {
 }
 
 #Preview {
-    SectionsScreen(title: "")
+    NavigationStack {
+        SectionsScreen(title: "Sections")
+    }
 }

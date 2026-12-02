@@ -53,9 +53,49 @@ let sections = [
             "52. Refactoring and Displaying Weather on the Screen",
         ]
     ),
-    Section(id: 13, title: "Section 13", name: "Sections 13", description: ""),
-    Section(id: 14, title: "Section 14", name: "Sections 14", description: ""),
-    Section(id: 15, title: "Section 15", name: "Sections 15", description: ""),
+    Section(
+        id: 13,
+        title: "Section 13",
+        name: "MV Pattern: Getting Started",
+        description: "MV Pattern: Getting Started",
+        subSections: [
+            "53. Understanding MVVM Pattern",
+            "54. MVVM in WPF vs SwiftUI",
+            "55. Limitations of MVVM in SwiftUI",
+            "56. Resources",
+            "57. Consuming JSON and Displaying Products on Screen Using MVVM",
+            "58. Consuming JSON and Displaying Products on Screen Using MV Pattern",
+        ]
+    ),
+    Section(
+        id: 14,
+        title: "Section 14",
+        name: "MV Pattern: Validation",
+        description: "MV Pattern: Validation",
+        subSections: [
+            "59. Simple Form Validation",
+            "60. Form Validation with Error Messages and LoginFormError",
+            "61. Form Validation with View Model",
+            "62. Form Validation with Summary Messages",
+        ]
+    ),
+    Section(
+        id: 15,
+        title: "Section 15",
+        name: "Coffee Order App",
+        description:
+            "MV Pattern: Coffee Order App - Getting Started and Displaying Orders",
+        subSections: [
+            "63. What we will be building?",
+            "64. Understanding the App Architecture",
+            "65. Tour of the Server",
+            "66. Resource: TEST Server Endpoints",
+            "67. Resource: PROD Server Endpoints",
+            "68. Implementing Webservice and Order Model",
+            "69. Implementing CoffeeModel Aggregate Root",
+            "70. Displaying All Coffee Orders",
+        ]
+    ),
     Section(id: 16, title: "Section 16", name: "Sections 16", description: ""),
     Section(id: 17, title: "Section 17", name: "Sections 17", description: ""),
     Section(id: 18, title: "Section 18", name: "Sections 18", description: ""),
