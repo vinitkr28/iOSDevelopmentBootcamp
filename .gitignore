@@ -1,4 +1,42 @@
+# macOS System Files
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode User Data & Personal Settings
+**/xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+
+# Build Artifacts & Derived Data
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager (SPM)
+.swiftpm/
+.build/
+Packages/
+# Uncomment below if you don't want to commit your Package.resolved lockfile
+# Package.resolved
+
+# CocoaPods (if used later)
+Pods/
+
+# Carthage (if used later)
+Carthage/Build/
+
+# Fastlane (if used later)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
 .idea
 
-**/xcuserdata/
