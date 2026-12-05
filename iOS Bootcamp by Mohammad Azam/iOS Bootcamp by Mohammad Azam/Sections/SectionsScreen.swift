@@ -41,7 +41,8 @@ struct SectionsScreen: View {
                 //                case "Section 13":
                 case "Section 14":
                     FormValidationScreen(title: section.name, section: section)
-                //                case "Section 15":
+                case "Section 15":
+                    HelloCoffeeApp(section: section)
                 //                case "Section 16":
                 //                case "Section 17":
                 //                case "Section 18":

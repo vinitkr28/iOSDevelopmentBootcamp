@@ -82,7 +82,7 @@ let sections = [
     Section(
         id: 15,
         title: "Section 15",
-        name: "Coffee Order App",
+        name: "Coffee Order App 1",
         description:
             "MV Pattern: Coffee Order App - Getting Started and Displaying Orders",
         subSections: [
@@ -96,7 +96,141 @@ let sections = [
             "70. Displaying All Coffee Orders",
         ]
     ),
-    Section(id: 16, title: "Section 16", name: "Sections 16", description: ""),
-    Section(id: 17, title: "Section 17", name: "Sections 17", description: ""),
-    Section(id: 18, title: "Section 18", name: "Sections 18", description: ""),
+    Section(
+        id: 16,
+        title: "Section 16",
+        name: "Coffee Order App 2",
+        description:
+            "MV Pattern: Coffee Order App - End to End Testing and Adding New Coffee Orders",
+        subSections: [
+            "71. Configuring App Environment for Testing",
+            "72. Writing End-to-End Testing for No Orders Found",
+            "73. Implementing Webservice to Place an Order",
+            "74. Implementing Add New Order View",
+            "75. Validating New Order",
+            "76. Placing an Order",
+            "77. Writing End-to-End Test for Placing an Order",
+        ]
+    ),
+    Section(
+        id: 17,
+        title: "Section 17",
+        name: "Coffee Order App 3",
+        description:
+            "MV Pattern: Coffee Order App - Updating and Deleting Orders",
+        subSections: [
+            "78. Implementing Delete Order",
+            "79. Writing End-to-End Test for Deleting an Order",
+            "80. Implementing Update Order Webservice and CoffeeModel",
+            "81. Implementing OrderDetailView",
+            "82. Implementing Update Order User Interface",
+            "83. Writing End-to-End Test for Updating an Existing Order",
+        ]
+    ),
+    Section(
+        id: 18,
+        title: "Section 18",
+        name: "Budget App 1",
+        description:
+            "MV Pattern: Budget App - Setting Up Core Data and Adding Budget Categories",
+        subSections: [
+            "84. What we will be building?",
+            "85. Creating Core Data Models",
+            "86. Setting Up the Core Data Manager",
+            "87. Adding a New Budget Category",
+            "88. Displaying Budget Categories",
+            "89. Implementing BudgetListView",
+            "90. Deleting a Budget Category",
+            "91. Preview, Dismiss and Refactoring",
+        ]
+    ),
+    Section(
+        id: 19,
+        title: "Section 19",
+        name: "Budget App 2",
+        description: "MV Pattern: Budget App - Adding Transactions",
+        subSections: [
+            "92. Creating the Transaction Core Data Model",
+            "93. Implementing BudgetDetailView",
+            "94. Saving a Transaction",
+            "95. Displaying All Transactions",
+            "96. Displaying Remaining and Overspending Amounts",
+        ]
+    ),
+    Section(
+        id: 20,
+        title: "Budget App 3",
+        name: "Sections 18",
+        description:
+            "MV Pattern: Budget App - Editing Budget Categories and Deleting Transactions",
+        subSections: [
+            "97. Deleting a Transaction",
+            "98. Resources",
+            "99. Implementing Sheet Action",
+            "100. Updating the Budget Category",
+            "101. Refactoring and Completing the App",
+        ]
+    ),
+    Section(
+        id: 21,
+        title: "Section 21",
+        name: "Combined Framework 1",
+        description: "Combined Framework: Introduction",
+        subSections: [
+            "102. What is Reactive programming?",
+            "103. Overview of Combine Framework",
+            "104. Key concepts: Publishers, Subscribers, Operators, and Subjects",
+        ]
+    ),
+    Section(
+        id: 22,
+        title: "Section 22",
+        name: "Combined Framework 2",
+        description: "Combined Framework: Publishers and Subscribers",
+        subSections: [
+            "105. Creating and working with Publishers",
+            "106. Subscribing to Publishers",
+            "107. Handling subscription lifecycles",
+            "108. Error handling and completion",
+        ]
+    ),
+    Section(id: 23, title: "Section 23", name: "Sections 18", description: ""),
+    Section(id: 24, title: "Section 24", name: "Sections 18", description: ""),
+    Section(id: 25, title: "Section 25", name: "Sections 18", description: ""),
+    Section(id: 26, title: "Section 26", name: "Sections 18", description: ""),
+    Section(id: 27, title: "Section 27", name: "Sections 18", description: ""),
+    Section(id: 28, title: "Section 28", name: "Sections 18", description: ""),
+    Section(id: 29, title: "Section 29", name: "Sections 18", description: ""),
+    Section(id: 30, title: "Section 30", name: "Sections 18", description: ""),
+    Section(id: 31, title: "Section 31", name: "Sections 18", description: ""),
+    Section(id: 32, title: "Section 32", name: "Sections 18", description: ""),
+    Section(id: 33, title: "Section 33", name: "Sections 18", description: ""),
+    Section(id: 34, title: "Section 34", name: "Sections 18", description: ""),
+    Section(id: 35, title: "Section 35", name: "Sections 18", description: ""),
+    Section(id: 36, title: "Section 36", name: "Sections 18", description: ""),
+    Section(id: 37, title: "Section 37", name: "Sections 18", description: ""),
+    Section(id: 38, title: "Section 38", name: "Sections 18", description: ""),
+    Section(id: 39, title: "Section 39", name: "Sections 18", description: ""),
+    Section(id: 40, title: "Section 40", name: "Sections 18", description: ""),
+    Section(id: 41, title: "Section 41", name: "Sections 18", description: ""),
+    Section(id: 42, title: "Section 42", name: "Sections 18", description: ""),
+    Section(id: 43, title: "Section 43", name: "Sections 18", description: ""),
+    Section(id: 44, title: "Section 44", name: "Sections 18", description: ""),
+    Section(id: 45, title: "Section 45", name: "Sections 18", description: ""),
+    Section(id: 46, title: "Section 46", name: "Sections 18", description: ""),
+    Section(id: 47, title: "Section 47", name: "Sections 18", description: ""),
+    Section(id: 48, title: "Section 48", name: "Sections 18", description: ""),
+    Section(id: 49, title: "Section 49", name: "Sections 18", description: ""),
+    Section(id: 50, title: "Section 50", name: "Sections 18", description: ""),
+    Section(id: 51, title: "Section 51", name: "Sections 18", description: ""),
+    Section(id: 52, title: "Section 52", name: "Sections 18", description: ""),
+    Section(id: 53, title: "Section 53", name: "Sections 18", description: ""),
+    Section(id: 54, title: "Section 54", name: "Sections 18", description: ""),
+    Section(id: 55, title: "Section 55", name: "Sections 18", description: ""),
+    Section(id: 56, title: "Section 56", name: "Sections 18", description: ""),
+    Section(id: 57, title: "Section 57", name: "Sections 18", description: ""),
+    Section(id: 58, title: "Section 58", name: "Sections 18", description: ""),
+    Section(id: 59, title: "Section 59", name: "Sections 18", description: ""),
+    Section(id: 60, title: "Section 60", name: "Sections 18", description: ""),
+    Section(id: 61, title: "Section 61", name: "Sections 18", description: ""),
 ]
