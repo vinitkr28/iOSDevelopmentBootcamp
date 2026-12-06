@@ -1,0 +1,52 @@
+//
+//  AppEnvironment.swift
+//  iOS Bootcamp by Mohammad Azam
+//
+//  Created by Vinit Kumar on 06/12/26.
+//
+
+import Foundation
+
+enum Endpoints {
+    case allOrders
+    case placeOrder
+
+    var path: String {
+        switch self {
+        case .allOrders:
+            return "/test/orders"
+        case .placeOrder:
+            return "/test/new-order"
+        }
+    }
+}
+
+struct Configuration {
+    lazy var environment: AppEnvironment = {
+        // read the value from environment variable
+
+        guard let env = ProcessInfo.processInfo.environment["Env"] else {
+            return AppEnvironment.dev
+        }
+
+        if env == "TEST" {
+            return AppEnvironment.test
+        }
+
+        return AppEnvironment.dev
+    }()
+}
+
+enum AppEnvironment {
+    case dev
+    case test
+
+    var baseURL: URL {
+        switch self {
+        case .dev:
+            return URL(string: "https://island-bramble.glitch.me")!
+        case .test:
+            return URL(string: "https://island-bramble.glitch.me")!
+        }
+    }
+}

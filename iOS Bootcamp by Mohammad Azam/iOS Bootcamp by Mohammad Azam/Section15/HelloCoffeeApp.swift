@@ -11,6 +11,8 @@ struct HelloCoffeeApp: View {
 
     let section: Section
 
+    @State private var isPresented: Bool = false
+    
     @EnvironmentObject private var model: CoffeeModel
 
     func populateOrders() async {
@@ -30,12 +32,24 @@ struct HelloCoffeeApp: View {
     }
 
     var body: some View {
-        VStack(spacing: 16) {
+        //        VStack(spacing: 16) {
+        VStack {
+            if model.devices.isEmpty {
+                Text("No orders found").accessibilityIdentifier("noOrdersText")
+            }
             List(model.devices) { device in
                 DeviceCellView(device: device)
             }
         }.task {
             await populateDevices()
+        }
+        .sheet(isPresented: $isPresented, content: { AddCoffeeView() })
+        .toolbar {
+            ToolbarItem(placement: .navigationBarTrailing) {
+                Button("Add New Order") {
+                    isPresented = true
+                }.accessibilityIdentifier("addNewOrderButton")
+            }
         }
     }
 }
@@ -60,7 +74,12 @@ struct HelloCoffeeApp: View {
             "70. Displaying All Coffee Orders",
         ]
     )
-    HelloCoffeeApp(section: section15).environmentObject(
-        CoffeeModel(webservice: WebService())
-    )
+    var config = Configuration()
+    NavigationStack {
+        HelloCoffeeApp(section: section15).environmentObject(
+            CoffeeModel(
+                webservice: WebService(baseURL: config.environment.baseURL)
+            )
+        )
+    }
 }

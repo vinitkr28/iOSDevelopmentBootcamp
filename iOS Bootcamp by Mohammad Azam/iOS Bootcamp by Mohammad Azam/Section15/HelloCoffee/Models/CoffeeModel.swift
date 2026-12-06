@@ -19,13 +19,21 @@ class CoffeeModel: ObservableObject {
     init(webservice: WebService) {
         self.webservice = webservice
     }
+    
+    
 
     func populateOrders() async throws {
         orders = try await webservice.getOrders()
     }
     
+    func placeOrder(_ order: Order) async throws {
+        let newOrder = try await webservice.placeOrder(order: order)
+        orders.append(newOrder)
+    }
+    
     func populateDevices() async throws {
-        devices = try await webservice.getDevices()
+        // To test empty value from API, comment this line.
+//        devices = try await webservice.getDevices()
     }
 }
 
