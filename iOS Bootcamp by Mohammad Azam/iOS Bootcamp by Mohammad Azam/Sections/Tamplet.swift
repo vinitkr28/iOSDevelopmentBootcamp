@@ -82,7 +82,7 @@ let sections = [
     Section(
         id: 15,
         title: "Section 15",
-        name: "Coffee Order App 1",
+        name: "Coffee Order App",
         description:
             "MV Pattern: Coffee Order App - Getting Started and Displaying Orders",
         subSections: [
@@ -99,7 +99,7 @@ let sections = [
     Section(
         id: 16,
         title: "Section 16",
-        name: "Coffee Order App 2",
+        name: "Coffee Order App",
         description:
             "MV Pattern: Coffee Order App - End to End Testing and Adding New Coffee Orders",
         subSections: [
@@ -115,7 +115,7 @@ let sections = [
     Section(
         id: 17,
         title: "Section 17",
-        name: "Coffee Order App 3",
+        name: "Coffee Order App",
         description:
             "MV Pattern: Coffee Order App - Updating and Deleting Orders",
         subSections: [

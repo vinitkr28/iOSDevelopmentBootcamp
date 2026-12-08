@@ -12,7 +12,21 @@ struct SectionsScreen: View {
 
     var body: some View {
 
-        List(sections) { section in
+        // Sections 16 and 17 are folded into a single "Section 15, 16, 17" row.
+        let listSection = sections
+            .filter { $0.title != "Section 16" && $0.title != "Section 17" }
+            .map { section in
+                guard section.title == "Section 15" else { return section }
+                return Section(
+                    id: section.id,
+                    title: "Section 15, 16, 17",
+                    name: section.name,
+                    description: section.description,
+                    subSections: section.subSections
+                )
+            }
+
+        List(listSection) { section in
             NavigationLink(value: section) {
                 HStack {
                     Text(section.title)
@@ -35,13 +49,13 @@ struct SectionsScreen: View {
                     StateAndBindingScreen(section: section)
 
                 case "Section 12":
-                    //                    Section12aWeatherScreen(section: section)
+                    //Section12aWeatherScreen(section: section)
                     Section12bWeatherScreen(section: section)
 
-                //                case "Section 13":
+                // case "Section 13":
                 case "Section 14":
                     FormValidationScreen(title: section.name, section: section)
-                case "Section 15":
+                case "Section 15, 16, 17":
                     HelloCoffeeApp(section: section)
                 //                case "Section 16":
                 //                case "Section 17":

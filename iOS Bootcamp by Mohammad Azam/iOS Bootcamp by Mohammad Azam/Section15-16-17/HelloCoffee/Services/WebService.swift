@@ -21,6 +21,70 @@ class WebService {
         self.baseURL = baseURL
     }
 
+    func updateOrder(order: Order) async throws -> Order {
+        guard let orderId = order.id else {
+            throw WebServiceError.badRequest
+        }
+
+        guard
+            let url = URL(
+                string: Endpoints.updateOrder(orderId).path,
+                relativeTo: baseURL
+            )
+        else {
+            throw WebServiceError.badRequest
+        }
+
+        var request = URLRequest(url: url)
+        request.httpMethod = "PUT"
+        request.addValue("application/json", forHTTPHeaderField: "Content-Type")
+
+        let (data, response) = try await URLSession.shared.data(for: request)
+
+        guard let httpResponse = response as? HTTPURLResponse,
+            httpResponse.statusCode == 200
+        else {
+            throw WebServiceError.badRequest
+        }
+
+        guard
+            let updatedOrder = try? JSONDecoder().decode(Order.self, from: data)
+        else {
+            throw WebServiceError.decodingError
+        }
+
+        return updatedOrder
+    }
+
+    func deleteOrder(orderId: Int) async throws -> Order {
+        guard
+            let url = URL(
+                string: Endpoints.deleteOrder(orderId).path,
+                relativeTo: baseURL
+            )
+        else {
+            throw WebServiceError.badUrl
+        }
+
+        var request = URLRequest(url: url)
+        request.httpMethod = "DELETE"
+
+        let (data, response) = try await URLSession.shared.data(for: request)
+        guard let httpResponse = response as? HTTPURLResponse,
+            httpResponse.statusCode == 200
+        else {
+            throw WebServiceError.badRequest
+        }
+
+        guard
+            let deleteOrder = try? JSONDecoder().decode(Order.self, from: data)
+        else {
+            throw WebServiceError.decodingError
+        }
+
+        return deleteOrder
+    }
+
     func placeOrder(order: Order) async throws -> Order {
         guard
             let url = URL(

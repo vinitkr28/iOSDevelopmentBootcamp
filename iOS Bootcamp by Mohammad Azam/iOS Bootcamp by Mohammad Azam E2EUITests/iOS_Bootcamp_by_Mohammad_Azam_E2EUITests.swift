@@ -7,37 +7,110 @@
 
 import XCTest
 
+final class when_deleting_an_order: XCTestCase {
+    private var app: XCUIApplication!
+    
+    override func setUp() {
+        app = launchSection15Screen()
+        
+        //go to the add order screen
+        app.buttons["addNewOrderButton"].tap()
+
+        //fill out the textfields
+        let nameTextField = app.textFields["name"]
+        let coffeeNameTextField = app.textFields["coffeeName"]
+        let priceTextField = app.textFields["price"]
+        let placeOrderButton = app.buttons["placeOrderButton"]
+
+        nameTextField.tap()
+        nameTextField.typeText("John")
+
+        coffeeNameTextField.tap()
+        coffeeNameTextField.typeText("Hot Coffee")
+
+        priceTextField.tap()
+        priceTextField.typeText("4.50")
+
+        //place the order
+        placeOrderButton.tap()
+    }
+    
+    func test_should_delete_order_successfully(){
+        let collectionViewQuery = XCUIApplication().collectionViews
+        let cellsQuery = collectionViewQuery.cells
+        let element = cellsQuery.children(matching: .other).element(boundBy: 1).children(matching: .other).element
+        element.swipeLeft()
+        collectionViewQuery.buttons["Delete"].tap()
+        
+        let orderList = app.collectionViews["orderList"]
+        XCTAssertEqual(0, orderList.cells.count)
+    }
+}
+
+final class when_adding_a_new_coffee_order: XCTestCase {
+    private var app: XCUIApplication!
+
+    // called before running each test
+    override func setUp() {
+        app = launchSection15Screen()
+
+        // go to place order screen
+        app.buttons["addNewOrderButton"].tap()
+
+        //fill out the textfields
+        let nameTextField = app.textFields["name"]
+        let coffeeNameTextField = app.textFields["coffeeName"]
+        let priceTextField = app.textFields["price"]
+        let placeOrderButton = app.buttons["placeOrderButton"]
+
+        nameTextField.tap()
+        nameTextField.typeText("John")
+
+        coffeeNameTextField.tap()
+        coffeeNameTextField.typeText("Hot Coffee")
+
+        priceTextField.tap()
+        priceTextField.typeText("4.50")
+
+        //place the order
+        placeOrderButton.tap()
+    }
+
+    func test_should_display_coffee_order_in_list_successfully() throws {
+
+        XCTAssertEqual("John", app.staticTexts["orderNameText"].label)
+        XCTAssertEqual(
+            "Hot Coffee (Medium)",
+            app.staticTexts["coffeeNameAndSizeText"].label
+        )
+        XCTAssertEqual("$4.50", app.staticTexts["coffeePriceText"].label)
+    }
+
+    // called after running each test
+    override func tearDown() {
+        Task {
+            guard
+                let url = URL(
+                    string: "/test/clear-orders",
+                    relativeTo: URL(string: "https://island-bramble.glitch.me")!
+                )
+            else {
+                return
+            }
+
+            let (_, _) = try! await URLSession.shared.data(from: url)
+        }
+    }
+}
+
 final class when_app_is_launched_with_no_orders: XCTestCase {
 
     func test_should_make_sure_no_orders_message_is_displayed() {
-        let app = XCUIApplication()
-        continueAfterFailure = false
-        
-        app.launchEnvironment = ["ENV": "TEST"]
-        app.launch()
-        
-        // The app opens on ContentView; navigate to Section 15 (HelloCoffeeApp)
-        app.staticTexts["one"].tap()
-        
-        // The row's HStack is merged into a single button whose label starts with
-        // "Section 15", so match on the button rather than a static text.
-        let section15 = app.buttons.matching(
-            NSPredicate(format: "label BEGINSWITH %@", "Section 15")
-        ).firstMatch
-        
-        // List rows are lazy; scroll until the row has been loaded.
-        var attempts = 0
-        while !section15.exists && attempts < 10 {
-            app.swipeUp()
-            attempts += 1
-        }
-        XCTAssertTrue(section15.waitForExistence(timeout: 5))
-        section15.tap()
+        let app = launchSection15Screen()
         
         let noOrdersText = app.staticTexts["noOrdersText"]
         XCTAssertTrue(noOrdersText.waitForExistence(timeout: 5))
         XCTAssertEqual("No orders found", noOrdersText.label)
     }
-    
-    
 }
+
