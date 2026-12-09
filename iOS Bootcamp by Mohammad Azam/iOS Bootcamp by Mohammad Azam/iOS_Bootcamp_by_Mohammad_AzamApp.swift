@@ -27,6 +27,7 @@ struct iOS_Bootcamp_by_Mohammad_AzamApp: App {
                 ContentView(title: "Sections")
             }
             // Must be on the stack so navigationDestination views inherit it
+            .environment(\.managedObjectContext, CoreDataManager.shared.viewContext)
             .environmentObject(appState)
             .environment(appState2)
             //inject coffeModel which is in Section15

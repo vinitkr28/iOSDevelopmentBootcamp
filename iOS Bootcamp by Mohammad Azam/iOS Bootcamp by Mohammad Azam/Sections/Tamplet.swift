@@ -5,17 +5,17 @@
 //  Created by Vinit Kumar on 20/11/26.
 
 let sections = [
-    Section(id: 1, title: "Section 01", name: "Sections 01", description: ""),
-    Section(id: 2, title: "Section 02", name: "Sections 02", description: ""),
-    Section(id: 3, title: "Section 03", name: "Sections 03", description: ""),
-    Section(id: 4, title: "Section 04", name: "Sections 04", description: ""),
-    Section(id: 5, title: "Section 05", name: "Sections 05", description: ""),
-    Section(id: 6, title: "Section 06", name: "Sections 06", description: ""),
-    Section(id: 7, title: "Section 07", name: "Sections 07", description: ""),
-    Section(id: 8, title: "Section 08", name: "Sections 08", description: ""),
+    Section(id: 1, title: "01.", name: "Sections 01", description: ""),
+    Section(id: 2, title: "02.", name: "Sections 02", description: ""),
+    Section(id: 3, title: "03.", name: "Sections 03", description: ""),
+    Section(id: 4, title: "04.", name: "Sections 04", description: ""),
+    Section(id: 5, title: "05.", name: "Sections 05", description: ""),
+    Section(id: 6, title: "06.", name: "Sections 06", description: ""),
+    Section(id: 7, title: "07.", name: "Sections 07", description: ""),
+    Section(id: 8, title: "08.", name: "Sections 08", description: ""),
     Section(
         id: 9,
-        title: "Section 09",
+        title: "09.",
         name: "Getting Started",
         description: "",
         subSections: [
@@ -24,10 +24,10 @@ let sections = [
             "34. Displaying Images",
         ]
     ),
-    Section(id: 10, title: "Section 10", name: "Hike", description: ""),
+    Section(id: 10, title: "10.", name: "Hike", description: ""),
     Section(
         id: 11,
-        title: "Section 11",
+        title: "11.",
         name: "State and Binding",
         description: "SwiftUI Fundamentals: Understanding State and Binding",
         subSections: [
@@ -40,7 +40,7 @@ let sections = [
     ),
     Section(
         id: 12,
-        title: "Section 12",
+        title: "12.",
         name: "Weather App",
         description: "Implementing Weather App Using Web API and MV Pattern",
         subSections: [
@@ -55,7 +55,7 @@ let sections = [
     ),
     Section(
         id: 13,
-        title: "Section 13",
+        title: "13.",
         name: "MV Pattern: Getting Started",
         description: "MV Pattern: Getting Started",
         subSections: [
@@ -69,7 +69,7 @@ let sections = [
     ),
     Section(
         id: 14,
-        title: "Section 14",
+        title: "14.",
         name: "MV Pattern: Validation",
         description: "MV Pattern: Validation",
         subSections: [
@@ -81,7 +81,7 @@ let sections = [
     ),
     Section(
         id: 15,
-        title: "Section 15",
+        title: "15.",
         name: "Coffee Order App",
         description:
             "MV Pattern: Coffee Order App - Getting Started and Displaying Orders",
@@ -98,7 +98,7 @@ let sections = [
     ),
     Section(
         id: 16,
-        title: "Section 16",
+        title: "16.",
         name: "Coffee Order App",
         description:
             "MV Pattern: Coffee Order App - End to End Testing and Adding New Coffee Orders",
@@ -114,7 +114,7 @@ let sections = [
     ),
     Section(
         id: 17,
-        title: "Section 17",
+        title: "17.",
         name: "Coffee Order App",
         description:
             "MV Pattern: Coffee Order App - Updating and Deleting Orders",
@@ -129,8 +129,8 @@ let sections = [
     ),
     Section(
         id: 18,
-        title: "Section 18",
-        name: "Budget App 1",
+        title: "18.",
+        name: "Budget App",
         description:
             "MV Pattern: Budget App - Setting Up Core Data and Adding Budget Categories",
         subSections: [
@@ -146,7 +146,7 @@ let sections = [
     ),
     Section(
         id: 19,
-        title: "Section 19",
+        title: "19.",
         name: "Budget App 2",
         description: "MV Pattern: Budget App - Adding Transactions",
         subSections: [
@@ -159,8 +159,8 @@ let sections = [
     ),
     Section(
         id: 20,
-        title: "Budget App 3",
-        name: "Sections 18",
+        title: "20.",
+        name: "Budget App 3",
         description:
             "MV Pattern: Budget App - Editing Budget Categories and Deleting Transactions",
         subSections: [
@@ -173,7 +173,7 @@ let sections = [
     ),
     Section(
         id: 21,
-        title: "Section 21",
+        title: "21.",
         name: "Combined Framework 1",
         description: "Combined Framework: Introduction",
         subSections: [
@@ -184,7 +184,7 @@ let sections = [
     ),
     Section(
         id: 22,
-        title: "Section 22",
+        title: "22.",
         name: "Combined Framework 2",
         description: "Combined Framework: Publishers and Subscribers",
         subSections: [
@@ -194,43 +194,43 @@ let sections = [
             "108. Error handling and completion",
         ]
     ),
-    Section(id: 23, title: "Section 23", name: "Sections 18", description: ""),
-    Section(id: 24, title: "Section 24", name: "Sections 18", description: ""),
-    Section(id: 25, title: "Section 25", name: "Sections 18", description: ""),
-    Section(id: 26, title: "Section 26", name: "Sections 18", description: ""),
-    Section(id: 27, title: "Section 27", name: "Sections 18", description: ""),
-    Section(id: 28, title: "Section 28", name: "Sections 18", description: ""),
-    Section(id: 29, title: "Section 29", name: "Sections 18", description: ""),
-    Section(id: 30, title: "Section 30", name: "Sections 18", description: ""),
-    Section(id: 31, title: "Section 31", name: "Sections 18", description: ""),
-    Section(id: 32, title: "Section 32", name: "Sections 18", description: ""),
-    Section(id: 33, title: "Section 33", name: "Sections 18", description: ""),
-    Section(id: 34, title: "Section 34", name: "Sections 18", description: ""),
-    Section(id: 35, title: "Section 35", name: "Sections 18", description: ""),
-    Section(id: 36, title: "Section 36", name: "Sections 18", description: ""),
-    Section(id: 37, title: "Section 37", name: "Sections 18", description: ""),
-    Section(id: 38, title: "Section 38", name: "Sections 18", description: ""),
-    Section(id: 39, title: "Section 39", name: "Sections 18", description: ""),
-    Section(id: 40, title: "Section 40", name: "Sections 18", description: ""),
-    Section(id: 41, title: "Section 41", name: "Sections 18", description: ""),
-    Section(id: 42, title: "Section 42", name: "Sections 18", description: ""),
-    Section(id: 43, title: "Section 43", name: "Sections 18", description: ""),
-    Section(id: 44, title: "Section 44", name: "Sections 18", description: ""),
-    Section(id: 45, title: "Section 45", name: "Sections 18", description: ""),
-    Section(id: 46, title: "Section 46", name: "Sections 18", description: ""),
-    Section(id: 47, title: "Section 47", name: "Sections 18", description: ""),
-    Section(id: 48, title: "Section 48", name: "Sections 18", description: ""),
-    Section(id: 49, title: "Section 49", name: "Sections 18", description: ""),
-    Section(id: 50, title: "Section 50", name: "Sections 18", description: ""),
-    Section(id: 51, title: "Section 51", name: "Sections 18", description: ""),
-    Section(id: 52, title: "Section 52", name: "Sections 18", description: ""),
-    Section(id: 53, title: "Section 53", name: "Sections 18", description: ""),
-    Section(id: 54, title: "Section 54", name: "Sections 18", description: ""),
-    Section(id: 55, title: "Section 55", name: "Sections 18", description: ""),
-    Section(id: 56, title: "Section 56", name: "Sections 18", description: ""),
-    Section(id: 57, title: "Section 57", name: "Sections 18", description: ""),
-    Section(id: 58, title: "Section 58", name: "Sections 18", description: ""),
-    Section(id: 59, title: "Section 59", name: "Sections 18", description: ""),
-    Section(id: 60, title: "Section 60", name: "Sections 18", description: ""),
-    Section(id: 61, title: "Section 61", name: "Sections 18", description: ""),
+    Section(id: 23, title: "23.", name: "Sections 18", description: ""),
+    Section(id: 24, title: "24.", name: "Sections 18", description: ""),
+    Section(id: 25, title: "25.", name: "Sections 18", description: ""),
+    Section(id: 26, title: "26.", name: "Sections 18", description: ""),
+    Section(id: 27, title: "27.", name: "Sections 18", description: ""),
+    Section(id: 28, title: "28.", name: "Sections 18", description: ""),
+    Section(id: 29, title: "29.", name: "Sections 18", description: ""),
+    Section(id: 30, title: "30.", name: "Sections 18", description: ""),
+    Section(id: 31, title: "31.", name: "Sections 18", description: ""),
+    Section(id: 32, title: "32.", name: "Sections 18", description: ""),
+    Section(id: 33, title: "33.", name: "Sections 18", description: ""),
+    Section(id: 34, title: "34.", name: "Sections 18", description: ""),
+    Section(id: 35, title: "35.", name: "Sections 18", description: ""),
+    Section(id: 36, title: "36.", name: "Sections 18", description: ""),
+    Section(id: 37, title: "37.", name: "Sections 18", description: ""),
+    Section(id: 38, title: "38.", name: "Sections 18", description: ""),
+    Section(id: 39, title: "39.", name: "Sections 18", description: ""),
+    Section(id: 40, title: "40.", name: "Sections 18", description: ""),
+    Section(id: 41, title: "41.", name: "Sections 18", description: ""),
+    Section(id: 42, title: "42.", name: "Sections 18", description: ""),
+    Section(id: 43, title: "43.", name: "Sections 18", description: ""),
+    Section(id: 44, title: "44.", name: "Sections 18", description: ""),
+    Section(id: 45, title: "45.", name: "Sections 18", description: ""),
+    Section(id: 46, title: "46.", name: "Sections 18", description: ""),
+    Section(id: 47, title: "47.", name: "Sections 18", description: ""),
+    Section(id: 48, title: "48.", name: "Sections 18", description: ""),
+    Section(id: 49, title: "49.", name: "Sections 18", description: ""),
+    Section(id: 50, title: "50.", name: "Sections 18", description: ""),
+    Section(id: 51, title: "51.", name: "Sections 18", description: ""),
+    Section(id: 52, title: "52.", name: "Sections 18", description: ""),
+    Section(id: 53, title: "53.", name: "Sections 18", description: ""),
+    Section(id: 54, title: "54.", name: "Sections 18", description: ""),
+    Section(id: 55, title: "55.", name: "Sections 18", description: ""),
+    Section(id: 56, title: "56.", name: "Sections 18", description: ""),
+    Section(id: 57, title: "57.", name: "Sections 18", description: ""),
+    Section(id: 58, title: "58.", name: "Sections 18", description: ""),
+    Section(id: 59, title: "59.", name: "Sections 18", description: ""),
+    Section(id: 60, title: "60.", name: "Sections 18", description: ""),
+    Section(id: 61, title: "61.", name: "Sections 18", description: ""),
 ]

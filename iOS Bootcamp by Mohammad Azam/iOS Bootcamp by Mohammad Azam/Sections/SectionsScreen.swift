@@ -13,13 +13,25 @@ struct SectionsScreen: View {
     var body: some View {
 
         // Sections 16 and 17 are folded into a single "Section 15, 16, 17" row.
-        let listSection = sections
-            .filter { $0.title != "Section 16" && $0.title != "Section 17" }
+        let listSection =
+            sections
+            .filter { $0.title != "16." && $0.title != "17." }
             .map { section in
-                guard section.title == "Section 15" else { return section }
+                guard section.title == "15." else { return section }
                 return Section(
                     id: section.id,
-                    title: "Section 15, 16, 17",
+                    title: "15, 16, 17.",
+                    name: section.name,
+                    description: section.description,
+                    subSections: section.subSections
+                )
+            }
+            .filter { $0.title != "19." && $0.title != "20." }
+            .map { section in
+                guard section.title == "18." else { return section }
+                return Section(
+                    id: section.id,
+                    title: "18, 19, 20.",
                     name: section.name,
                     description: section.description,
                     subSections: section.subSections
@@ -31,7 +43,7 @@ struct SectionsScreen: View {
                 HStack {
                     Text(section.title)
                         .fontWeight(.semibold)
-                    Text("-")
+//                    Text(" ")
                     Text(section.name)
                 }
             }
@@ -39,28 +51,29 @@ struct SectionsScreen: View {
         }.navigationTitle(title)
             .navigationDestination(for: Section.self) { section in
                 switch section.title {
-                case "Section 09":
+                case "09.":
                     GettingStartedScreen(section: section)
 
-                case "Section 10":
+                case "10.":
                     HilkesScreen(section: section)
 
-                case "Section 11":
+                case "11.":
                     StateAndBindingScreen(section: section)
 
-                case "Section 12":
+                case "12.":
                     //Section12aWeatherScreen(section: section)
                     Section12bWeatherScreen(section: section)
 
-                // case "Section 13":
-                case "Section 14":
+                // case "13.":
+                case "14.":
                     FormValidationScreen(title: section.name, section: section)
-                case "Section 15, 16, 17":
+                case "15, 16, 17.":
                     HelloCoffeeApp(section: section)
-                //                case "Section 16":
-                //                case "Section 17":
-                //                case "Section 18":
-                //                case "Section 19":
+                case "18, 19, 20.":
+                    BudgetAppScreen(section: section)
+                //                case "19.":
+                //                case "20.":
+                //                case "21.":
                 default: Text("Not Found - \(section.title)")
 
                 }
