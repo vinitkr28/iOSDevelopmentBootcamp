@@ -11,6 +11,12 @@
 *.xccheckout
 *.moved-aside
 
+# Ignore personal user data and user-specific schemes
+#xcuserdata/
+
+# Keep shared schemes tracked in Git
+#!xcshareddata/xcschemes/*.xcscheme
+
 # Build Artifacts & Derived Data
 build/
 DerivedData/
