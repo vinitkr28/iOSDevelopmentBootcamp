@@ -7,6 +7,80 @@
 
 import XCTest
 
+final class wjen_updating_an_existing_order: XCTestCase {
+    private var app: XCUIApplication!
+    
+    override func setUp() {
+        app = launchSection15Screen()
+        
+        //go to the add order screen
+        app.buttons["addNewOrderButton"].tap()
+
+        //fill out the textfields
+        let nameTextField = app.textFields["name"]
+        let coffeeNameTextField = app.textFields["coffeeName"]
+        let priceTextField = app.textFields["price"]
+        let placeOrderButton = app.buttons["placeOrderButton"]
+
+        nameTextField.tap()
+        nameTextField.typeText("John")
+
+        coffeeNameTextField.tap()
+        coffeeNameTextField.typeText("Hot Coffee")
+
+        priceTextField.tap()
+        priceTextField.typeText("4.50")
+
+        //place the order
+        placeOrderButton.tap()
+    }
+    
+    func test_should_update_order_successfully() {
+        // go to the order screen
+        let orderList = app.collectionViews["orderList"]
+        orderList.buttons["orderNameText-coffeeNameAndSizeText-coffeePriceText"].tap()
+        
+        app.buttons["editOrderButton"].tap()
+        
+        let nameTextField = app.textFields["name"]
+        let coffeeNameTextField = app.textFields["coffeeName"]
+        let priceTextField = app.textFields["price"]
+        let placeOrderButton = app.buttons["placeOrderButton"]
+        
+        let _ = nameTextField.waitForExistence(timeout: 2.0)
+        nameTextField.tap(withNumberOfTaps: 2, numberOfTouches: 1)
+        nameTextField.typeText("John Edited")
+
+        let _ = coffeeNameTextField.waitForExistence(timeout: 10.0)
+        coffeeNameTextField.tap(withNumberOfTaps: 2, numberOfTouches: 1)
+        coffeeNameTextField.typeText("Hot Coffee Edited")
+
+        let _ = priceTextField.waitForExistence(timeout: 2.0)
+        priceTextField.tap(withNumberOfTaps: 2, numberOfTouches: 1)
+        priceTextField.typeText("50.50")
+        
+        placeOrderButton.tap()
+        
+        XCTAssertEqual("Hot Coffee Edited", app.staticTexts["coffeeNameText"].label)
+    }
+    
+    // called after running each test
+    override func tearDown() {
+        Task {
+            guard
+                let url = URL(
+                    string: "/test/clear-orders",
+                    relativeTo: URL(string: "https://island-bramble.glitch.me")!
+                )
+            else {
+                return
+            }
+
+            let (_, _) = try! await URLSession.shared.data(from: url)
+        }
+    }
+}
+
 final class when_deleting_an_order: XCTestCase {
     private var app: XCUIApplication!
     

@@ -91,7 +91,7 @@ struct HelloCoffeeApp: View {
                             }
                         }
                 }.onDelete(perform: deleteOrder)
-            }
+            }.accessibilityIdentifier("orderList")
         }.navigationDestination(for: Int.self) { orderId in
             OrderDetailView(orderId: orderId)
         }
