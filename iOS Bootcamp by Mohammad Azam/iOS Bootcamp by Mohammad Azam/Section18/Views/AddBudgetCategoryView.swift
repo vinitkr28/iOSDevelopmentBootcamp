@@ -5,17 +5,27 @@
 //  Created by Vinit Kumar on 09/12/26.
 //
 
-import SwiftUI
 import CoreData
+import SwiftUI
 
 struct AddBudgetCategoryView: View {
 
     @Environment(\.managedObjectContext) private var viewContext
     @Environment(\.dismiss) private var dismiss
 
-    @State private var title: String = ""
-    @State private var total: Double = 100
+    private let budgetCategory: BudgetCategory?
+
+    //    @State private var title: String = ""
+    //    @State private var total: Double = 100
+    @State private var title: String
+    @State private var total: Double
     @State private var messages: [String] = []
+
+    init(budgetCategory: BudgetCategory? = nil) {
+        self.budgetCategory = budgetCategory
+        _title = State(initialValue: budgetCategory?.title ?? "")
+        _total = State(initialValue: budgetCategory?.total ?? 100)
+    }
 
     var isFormValid: Bool {
         messages.removeAll()
@@ -33,7 +43,10 @@ struct AddBudgetCategoryView: View {
 
     private func save() {
 
-        let budgetCategory = BudgetCategory(context: viewContext)
+        //        let budgetCategory = BudgetCategory(context: viewContext)
+        // Edit the existing category if one was provided, otherwise create a new one
+        let budgetCategory =
+            budgetCategory ?? BudgetCategory(context: viewContext)
         budgetCategory.title = title
         budgetCategory.total = total
 
@@ -43,6 +56,30 @@ struct AddBudgetCategoryView: View {
             dismiss()
         } catch {
             print(error.localizedDescription)
+        }
+    }
+    
+    private func saveOrUpdate(){
+        if let budgetCategory {
+            // update the existing budget category
+            
+            // get the budget that you need to update
+            let budget = BudgetCategory.byID(budgetCategory.objectID)
+            budget.title = title
+            budget.total = total
+        } else {
+            // save the new budget category
+            
+            let budgetCategory = BudgetCategory(context: viewContext)
+            budgetCategory.title = title
+            budgetCategory.total = total
+        }
+        
+        do {
+            try viewContext.save()
+            dismiss()
+        } catch {
+            print(error)
         }
     }
 
@@ -62,7 +99,15 @@ struct AddBudgetCategoryView: View {
             ForEach(messages, id: \.self) { mesage in
                 Text(mesage)
             }
-        }.toolbar {
+        }
+//        .onAppear {
+//            if let budgetCategory {
+//                title = budgetCategory.title ?? ""
+//                total = budgetCategory.total
+//            }
+//        }
+
+        .toolbar {
             ToolbarItem(placement: .navigationBarLeading) {
                 Button(
                     "Cancel",
@@ -74,7 +119,8 @@ struct AddBudgetCategoryView: View {
             ToolbarItem(placement: .navigationBarTrailing) {
                 Button("Save") {
                     if isFormValid {
-                        save()
+//                        save()
+                        saveOrUpdate()
                     }
                 }
             }
