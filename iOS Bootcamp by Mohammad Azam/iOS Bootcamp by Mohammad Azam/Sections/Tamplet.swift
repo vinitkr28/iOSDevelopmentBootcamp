@@ -194,11 +194,66 @@ let sections = [
             "108. Error handling and completion",
         ]
     ),
-    Section(id: 23, title: "23.", name: "Sections 18", description: ""),
-    Section(id: 24, title: "24.", name: "Sections 18", description: ""),
-    Section(id: 25, title: "25.", name: "Sections 18", description: ""),
-    Section(id: 26, title: "26.", name: "Sections 18", description: ""),
-    Section(id: 27, title: "27.", name: "Sections 18", description: ""),
+    Section(
+        id: 23,
+        title: "23.",
+        name: "Combine Framework: Operators",
+        description: "Combine Framework: Operators",
+        subSections: [
+            "109. Transformation operators (map, flatMap, merge, etc.)",
+            "110. Filtering operators (filter, compactMap, debounce, etc.)",
+            "111. Combining operators (combineLatest, zip, switchToLatest, etc.)",
+            "112. Error handling operators (catch, replaceError, retry, etc.)",
+        ]
+    ),
+    Section(
+        id: 24,
+        title: "24.",
+        name: "Combine Framework: Subjects",
+        description: "Combine Framework: Subjects",
+        subSections: [
+            "113. Understanding Subjects in Combine (PassthroughSubject and CurrentValueSubject)",
+            "114. Creating custom Subjects",
+            "115. WeatherClient Using Subjects",
+        ]
+    ),
+    Section(
+        id: 25,
+        title: "25.",
+        name: "Sections 18",
+        description: "",
+        subSections: [
+            "116. Making network requests with Combine",
+            "117. Error handling and retries",
+            "118. Combining multiple network requests",
+        ]
+    ),
+    Section(
+        id: 26,
+        title: "26.",
+        name: "Sections 18",
+        description: "",
+        subSections: [
+            "119. Registering for OMDB API",
+            "120. Tour of the starter project",
+            "121. Implementing Movie Model",
+            "122. Implementing HTTPClient",
+            "123. Implementing MovieListViewModel",
+            "124. Integrating MovieListViewModel with MoviesViewController",
+            "125. Setting up search publisher",
+        ]
+    ),
+    Section(
+        id: 27,
+        title: "27.",
+        name: "Sections 18",
+        description: "",
+        subSections: [
+            "126. Tour of the starter project",
+            "127. Building the User Interface and passing httpClient as dependency",
+            "128. Setting up publisher and loading movies",
+        ]
+    ),
     Section(id: 28, title: "28.", name: "Sections 18", description: ""),
     Section(id: 29, title: "29.", name: "Sections 18", description: ""),
     Section(id: 30, title: "30.", name: "Sections 18", description: ""),
