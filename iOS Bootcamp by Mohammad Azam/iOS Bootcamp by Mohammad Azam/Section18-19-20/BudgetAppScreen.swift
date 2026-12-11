@@ -8,14 +8,28 @@
 import CoreData
 import SwiftUI
 
+enum SheetAction: Identifiable {
+    case add
+    case edit(BudgetCategory)
+
+    var id: String {
+        switch self {
+        case .add:
+            return "add"
+        case .edit(let budgetCategory):
+            return "edit-\(budgetCategory.objectID)"
+        }
+    }
+}
+
 struct BudgetAppScreen: View {
     let section: Section
 
     @Environment(\.managedObjectContext) private var viewContext
-    @FetchRequest(sortDescriptors: []) private var budgetCategoryResults:
-        FetchedResults<BudgetCategory>
+//    @FetchRequest(sortDescriptors: []) private var budgetCategoryResults:FetchedResults<BudgetCategory>
+    @FetchRequest(fetchRequest: BudgetCategory.all) var budgetCategoryResults
 
-    @State private var isPresented: Bool = false
+    @State private var sheetAction: SheetAction?
 
     var total: Double {
         budgetCategoryResults.reduce(0) { result, budgetCategory in
@@ -31,11 +45,18 @@ struct BudgetAppScreen: View {
             print(error)
         }
     }
+    
+    private func editBudgetCategory(budgetCategory: BudgetCategory) {
+        sheetAction = .edit(budgetCategory)
+    }
 
     var body: some View {
         VStack {
-            Text(total as NSNumber, formatter: NumberFormatter.currency)
-                .fontWeight(.bold)
+            HStack {
+                Text("Total Budget - ")
+                Text(total as NSNumber, formatter: NumberFormatter.currency)
+                    .fontWeight(.bold)
+            }
             /*
                         List(budgetCategoryResults) { budgetCategory in
                             Text(budgetCategory.title ?? "")
@@ -53,12 +74,18 @@ struct BudgetAppScreen: View {
 
             BudgetListView(
                 budgetCategoryResult: budgetCategoryResults,
-                onDeleteBudgetCategory: deleteBudgetCategory
+                onDeleteBudgetCategory: deleteBudgetCategory,
+                onEditBudgetCategory: editBudgetCategory
             )
         }
-        .sheet(isPresented: $isPresented) {
+        .sheet(item: $sheetAction) { action in
             NavigationStack {
-                AddBudgetCategoryView()
+                switch action {
+                case .add:
+                    AddBudgetCategoryView()
+                case .edit(let budgetCategory):
+                    AddBudgetCategoryView(budgetCategory: budgetCategory)
+                }
             }
         }
         .toolbar {
@@ -66,7 +93,7 @@ struct BudgetAppScreen: View {
                 placement: .navigationBarTrailing,
                 content: {
                     Button("Add Category") {
-                        isPresented = true
+                        sheetAction = .add
                     }
                 }
             )
