@@ -220,8 +220,8 @@ let sections = [
     Section(
         id: 25,
         title: "25.",
-        name: "Sections 18",
-        description: "",
+        name: "Combine Framework: Networking",
+        description: "Combine Framework: Networking",
         subSections: [
             "116. Making network requests with Combine",
             "117. Error handling and retries",
@@ -231,7 +231,7 @@ let sections = [
     Section(
         id: 26,
         title: "26.",
-        name: "Sections 18",
+        name: "Combine Framework: UIKit",
         description: "",
         subSections: [
             "119. Registering for OMDB API",
@@ -246,8 +246,8 @@ let sections = [
     Section(
         id: 27,
         title: "27.",
-        name: "Sections 18",
-        description: "",
+        name: "Starter Project",
+        description: "Combine: SwiftUI",
         subSections: [
             "126. Tour of the starter project",
             "127. Building the User Interface and passing httpClient as dependency",
