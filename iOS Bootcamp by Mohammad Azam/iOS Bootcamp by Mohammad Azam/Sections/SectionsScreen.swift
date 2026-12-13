@@ -8,42 +8,48 @@
 import SwiftUI
 
 struct SectionsScreen: View {
+    
     let title: String
 
+    /// Titles hidden from the list because they are folded into another row
+    /// (16/17 into "15, 16, 17.", 19/20 into "18, 19, 20.") or not shown yet.
+    private static let hiddenTitles: Set<String> = [
+        "16.", "17.", "19.", "20.", "21.", "22.", "23.", "24.", "25.",
+    ]
+
+    /// Titles that are renamed to represent a group of sections.
+    private static let renamedTitles: [String: String] = [
+        "15.": "15, 16, 17.",
+        "18.": "18, 19, 20.",
+    ]
+
+    private var listSection: [Section] {
+        var result: [Section] = []
+        for section in sections where !Self.hiddenTitles.contains(section.title) {
+            if let newTitle = Self.renamedTitles[section.title] {
+                result.append(
+                    Section(
+                        id: section.id,
+                        title: newTitle,
+                        name: section.name,
+                        description: section.description,
+                        subSections: section.subSections
+                    )
+                )
+            } else {
+                result.append(section)
+            }
+        }
+        return result
+    }
+
     var body: some View {
-
-        // Sections 16 and 17 are folded into a single "Section 15, 16, 17" row.
-        let listSection =
-            sections
-            .filter { $0.title != "16." && $0.title != "17." }
-            .map { section in
-                guard section.title == "15." else { return section }
-                return Section(
-                    id: section.id,
-                    title: "15, 16, 17.",
-                    name: section.name,
-                    description: section.description,
-                    subSections: section.subSections
-                )
-            }
-            .filter { $0.title != "19." && $0.title != "20." }
-            .map { section in
-                guard section.title == "18." else { return section }
-                return Section(
-                    id: section.id,
-                    title: "18, 19, 20.",
-                    name: section.name,
-                    description: section.description,
-                    subSections: section.subSections
-                )
-            }
-
         List(listSection) { section in
             NavigationLink(value: section) {
                 HStack {
                     Text(section.title)
                         .fontWeight(.semibold)
-//                    Text(" ")
+                    //                    Text(" ")
                     Text(section.name)
                 }
             }
@@ -71,7 +77,8 @@ struct SectionsScreen: View {
                     HelloCoffeeApp(section: section)
                 case "18, 19, 20.":
                     BudgetAppScreen(section: section)
-                //                case "19.":
+                case "26.":
+                    MovieViewControllerRepresentable()
                 //                case "20.":
                 //                case "21.":
                 default: Text("Not Found - \(section.title)")
@@ -79,6 +86,36 @@ struct SectionsScreen: View {
                 }
             }
 
+    }
+    
+    
+    private var listSectionA: [Section] {
+        // Sections 16 and 17 are folded into a single "Section 15, 16, 17" row.
+        let listSection =
+            sections
+            .filter { $0.title != "16." && $0.title != "17." }
+            .map { section in
+                guard section.title == "15." else { return section }
+                return Section(
+                    id: section.id,
+                    title: "15, 16, 17.",
+                    name: section.name,
+                    description: section.description,
+                    subSections: section.subSections
+                )
+            }
+            .filter { $0.title != "19." && $0.title != "20." }
+            .map { section in
+                guard section.title == "18." else { return section }
+                return Section(
+                    id: section.id,
+                    title: "18, 19, 20.",
+                    name: section.name,
+                    description: section.description,
+                    subSections: section.subSections
+                )
+            }
+        return listSection
     }
 }
 

@@ -33,4 +33,8 @@ extension String {
 
         return value < number
     }
+    
+    var urlEncoded: String? {
+        return addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed)
+    }
 }

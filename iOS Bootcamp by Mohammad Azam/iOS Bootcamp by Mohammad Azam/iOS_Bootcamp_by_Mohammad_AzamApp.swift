@@ -24,7 +24,7 @@ struct iOS_Bootcamp_by_Mohammad_AzamApp: App {
             if currentOrientation == UIDeviceOrientation.landscapeLeft {
                 
             }
-            print("currentOrientation: \(currentOrientation.rawValue)")
+//            print("currentOrientation: \(currentOrientation.rawValue)")
         }.store(in: &cancellable)
         
         
