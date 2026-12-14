@@ -11,7 +11,23 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "iOS Bootcamp by Mohammad Azam", "target-membership": [ "iOS Bootcamp by Mohammad Azam" ] },
+    {
+      "kind": "folder",
+      "path": "iOS Bootcamp by Mohammad Azam",
+      "target-membership": [
+        "iOS Bootcamp by Mohammad Azam",
+      ],
+      "membership-exceptions": [
+        {
+          "target": "iOS Bootcamp by Mohammad Azam E2EUITests",
+          "inclusions": [
+            "Extensions/String+Extensions.swift",
+            "Section26/Clients/HTTPClient.swift",
+            "Section26/Models/Movie.swift",
+          ],
+        },
+      ],
+    },
     { "kind": "folder", "path": "iOS Bootcamp by Mohammad Azam E2EUITests", "target-membership": [ "iOS Bootcamp by Mohammad Azam E2EUITests" ] },
     {
       "kind": "group",

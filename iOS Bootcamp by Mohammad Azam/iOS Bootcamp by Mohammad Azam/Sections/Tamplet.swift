@@ -246,7 +246,7 @@ let sections = [
     Section(
         id: 27,
         title: "27.",
-        name: "Starter Project",
+        name: "Combine: SwiftUI",
         description: "Combine: SwiftUI",
         subSections: [
             "126. Tour of the starter project",
@@ -254,9 +254,50 @@ let sections = [
             "128. Setting up publisher and loading movies",
         ]
     ),
-    Section(id: 28, title: "28.", name: "Sections 18", description: ""),
-    Section(id: 29, title: "29.", name: "Sections 18", description: ""),
-    Section(id: 30, title: "30.", name: "Sections 18", description: ""),
+    Section(
+        id: 28,
+        title: "28.",
+        name: "Combine: Custom operators, debugging and testing",
+        description:
+            "Combine: Custom operators, debugging and testing combine code",
+        subSections: [
+            "129. Custom operators",
+            "130. Custom operators with parameters",
+            "131. Combining operators",
+            "132. Debugging Combine code",
+            "133. Testing Combine code",
+            "134. Testing Combine code (HTTPClient)",
+        ]
+    ),
+    Section(
+        id: 29,
+        title: "29.",
+        name: "Core Data: Getting Started",
+        description: "Core Data: Getting Started",
+        subSections: [
+            "135. What is Core Data?",
+            "136. Core Data Stack",
+            "137. Core Data Models",
+        ]
+    ),
+    Section(
+        id: 30,
+        title: "30.",
+        name: "Core Data: Data Management",
+        description: "Core Data: Data Management",
+        subSections: [
+            "138. What we will be building?",
+            "139. Creating the TodoItem Model Using Core Data Editor",
+            "140. Implementing CoreDataProvider",
+            "141. Resource: Core data | automatically generated String and Date attributes are opt",
+            "142. Creating and Saving Data",
+            "143. Fetching Data",
+            "144. Marking TodoItem Complete and Incomplete",
+            "145. Updating Title of TodoItem Using In-Place Editing",
+            "146. Using ContentUnavailableView",
+            "147. Deleting Data",
+        ]
+    ),
     Section(id: 31, title: "31.", name: "Sections 18", description: ""),
     Section(id: 32, title: "32.", name: "Sections 18", description: ""),
     Section(id: 33, title: "33.", name: "Sections 18", description: ""),

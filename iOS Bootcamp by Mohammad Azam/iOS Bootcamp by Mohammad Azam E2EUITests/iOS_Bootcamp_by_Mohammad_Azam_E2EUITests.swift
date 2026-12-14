@@ -5,6 +5,8 @@
 //  Created by Vinit Kumar on 06/12/26.
 //
 
+// To include this click on the Project name[iOS Bootcamp by Mohammad Azam] -> Editor -> Add Target... -> Unit Testing Bundle -> Give some same[use suggested name]
+
 import XCTest
 
 final class wjen_updating_an_existing_order: XCTestCase {

@@ -4,6 +4,7 @@
 //
 //  Created by Vinit Kumar on 03/12/26.
 //
+// In the Identifier and Type -> Target Membership => include iOS Bootcamp by Mohammad Azam E2EUITests
 
 import Foundation
 
