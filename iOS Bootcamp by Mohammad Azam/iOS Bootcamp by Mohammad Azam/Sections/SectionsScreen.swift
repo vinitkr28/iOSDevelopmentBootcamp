@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct SectionsScreen: View {
-    
+
     let title: String
 
     /// Titles hidden from the list because they are folded into another row
@@ -25,7 +25,8 @@ struct SectionsScreen: View {
 
     private var listSection: [Section] {
         var result: [Section] = []
-        for section in sections where !Self.hiddenTitles.contains(section.title) {
+        for section in sections where !Self.hiddenTitles.contains(section.title)
+        {
             if let newTitle = Self.renamedTitles[section.title] {
                 result.append(
                     Section(
@@ -79,16 +80,38 @@ struct SectionsScreen: View {
                     BudgetAppScreen(section: section)
                 case "26.":
                     MovieViewControllerRepresentable()
-                //                case "20.":
-                //                case "21.":
-                default: Text("Not Found - \(section.title)")
+                case "27.":
+                    MoviesSwiftUIScreen(httpClient: HTTPClient())
+                default:
+                    VStack(spacing: 12) {
+                        // Centered, bold "Not Found" header
+                        Text("- Not Found - ")
+                            .fontWeight(.bold)
+                            .multilineTextAlignment(.leading)
+                        Text("\(section.title) \(section.name)")
+                            .fontWeight(.bold)
+                            .multilineTextAlignment(.center)
+                        Text(section.description)
+                            .multilineTextAlignment(.center)
 
+                        // Sub-sections listed point by point
+                        VStack(alignment: .leading, spacing: 6) {
+                            ForEach(section.subSections, id: \.self) { subSec in
+                                HStack(alignment: .firstTextBaseline, spacing: 8) {
+                                    Text("•")
+                                    Text(subSec)
+                                }
+                            }
+                        }
+                        Spacer()
+                    }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .padding()
                 }
             }
 
     }
-    
-    
+
     private var listSectionA: [Section] {
         // Sections 16 and 17 are folded into a single "Section 15, 16, 17" row.
         let listSection =
