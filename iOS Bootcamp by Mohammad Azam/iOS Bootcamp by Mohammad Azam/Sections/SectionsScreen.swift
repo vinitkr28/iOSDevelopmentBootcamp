@@ -14,13 +14,14 @@ struct SectionsScreen: View {
     /// Titles hidden from the list because they are folded into another row
     /// (16/17 into "15, 16, 17.", 19/20 into "18, 19, 20.") or not shown yet.
     private static let hiddenTitles: Set<String> = [
-        "16.", "17.", "19.", "20.", "21.", "22.", "23.", "24.", "25.",
+        "16.", "17.", "19.", "20.", "21.", "22.", "23.", "24.", "25.", "32.", "33.", "34."
     ]
 
     /// Titles that are renamed to represent a group of sections.
     private static let renamedTitles: [String: String] = [
         "15.": "15, 16, 17.",
         "18.": "18, 19, 20.",
+        "31.": "31, 32, 33, 34.",
     ]
 
     private var listSection: [Section] {
@@ -55,7 +56,10 @@ struct SectionsScreen: View {
                 }
             }
 
-        }.navigationTitle(title)
+        }
+        // Remove the extra gap between the navigation title and the first row
+        .contentMargins(.top, 0, for: .scrollContent)
+        .navigationTitle(title)
             .navigationDestination(for: Section.self) { section in
                 switch section.title {
                 case "09.":
@@ -82,6 +86,10 @@ struct SectionsScreen: View {
                     MovieViewControllerRepresentable()
                 case "27.":
                     MoviesSwiftUIScreen(httpClient: HTTPClient())
+                case "31, 32, 33, 34.":
+                    // Section 31 uses its own Core Data model, so inject its context here
+                    BudgetListScreen(section: section)
+                        .environment(\.managedObjectContext, CoreDataProviderSection31.shared.context)
                 default:
                     VStack(spacing: 12) {
                         // Centered, bold "Not Found" header
