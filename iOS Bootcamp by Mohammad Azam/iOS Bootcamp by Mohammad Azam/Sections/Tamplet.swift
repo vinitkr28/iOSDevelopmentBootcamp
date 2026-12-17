@@ -5,26 +5,118 @@
 //  Created by Vinit Kumar on 20/11/26.
 
 let sections = [
-    Section(id: 1, title: "01.", name: "Sections 01", description: ""),
-    Section(id: 2, title: "02.", name: "Sections 02", description: ""),
-    Section(id: 3, title: "03.", name: "Sections 03", description: ""),
-    Section(id: 4, title: "04.", name: "Sections 04", description: ""),
-    Section(id: 5, title: "05.", name: "Sections 05", description: ""),
-    Section(id: 6, title: "06.", name: "Sections 06", description: ""),
-    Section(id: 7, title: "07.", name: "Sections 07", description: ""),
-    Section(id: 8, title: "08.", name: "Sections 08", description: ""),
+    Section(
+        id: 1,
+        title: "01.",
+        name: "Introduction",
+        description: "Introduction",
+        subSections: [
+            "1. Introduction",
+            "2. IMPORTANT: Migrating Glitch API to Heroku",
+            "3. Exercise Files",
+        ]
+    ),
+    Section(
+        id: 2,
+        title: "02.",
+        name: "Swift Basics",
+        description: "Swift Fundamentals - Swift Basics",
+        subSections: [
+            "4. Setting up your development environment (Xcode)",
+            "5. Variables and Constants",
+            "6. Operators and Expressions",
+            "7. Strings and String Interpolation",
+        ]
+    ),
+    Section(
+        id: 3,
+        title: "03.",
+        name: "Control Flow",
+        description: "Swift Fundamentals - Control Flow",
+        subSections: [
+            "8. Conditional Statements",
+            "9. Switch Statements",
+            "10. Loops",
+        ]
+    ),
+    Section(
+        id: 4,
+        title: "04.",
+        name: "Functions and Closures",
+        description: "Swift Fundamentals - Functions and Closures",
+        subSections: [
+            "11. Defining and Using Functions",
+            "12. Closures",
+        ]
+    ),
+    Section(
+        id: 5,
+        title: "05.",
+        name: "Optionals",
+        description: "Swift Fundamentals - Optionals",
+        subSections: [
+            "13. Nil-Coalescing Operator",
+            "14. Optional Chaining",
+            "15. Force Unwrapping",
+            "16. Implicitly Unwrapped Optionals",
+            "17. Optional Mapping and Flat Mapping",
+        ]
+    ),
+    Section(
+        id: 6,
+        title: "06.",
+        name: "Generics",
+        description: "Swift Fundamentals - Generics",
+        subSections: [
+            "18. Associated Types",
+            "19. Generic Functions",
+            "20. Generic Structs and Classes",
+            "21. Constraints on Generic Types",
+        ]
+    ),
+    Section(
+        id: 7,
+        title: "07.",
+        name: "Protocols",
+        description: "Swift Fundamentals - Protocols",
+        subSections: [
+            "22. Protocol Inheritance",
+            "23. Protocol Composition",
+            "24. Using Protocols as Types",
+            "25. Protocol Extensions",
+        ]
+    ),
+    Section(
+        id: 8,
+        title: "08.",
+        name: "Enumeration",
+        description: "Swift Fundamentals - Enumeration",
+        subSections: [
+            "26. Raw Values",
+            "27. Associated Values",
+            "28. Nested Enums",
+            "29. Enums with Protocol Conformance",
+            "30. Enum with Static Functions",
+            "31. Enums with Computed Properties",
+        ]
+    ),
     Section(
         id: 9,
         title: "09.",
         name: "Getting Started",
-        description: "",
+        description: "Swift Fundamentals - Getting Started",
         subSections: [
             "32. Hello SwiftUI",
             "33. Customizing Text and Combining Views Using Stacks",
             "34. Displaying Images",
         ]
     ),
-    Section(id: 10, title: "10.", name: "Hike", description: ""),
+    Section(id: 10, title: "10.", name: "Building List and Navigation", description: "Swift Fundamentals - Building List and Navigation", subSections: [
+        "35. Displaying Hikes in a SwiftUI List",
+        "36. Adding Navigation",
+        "37. Implementing Hike Detail Screen",
+        "38. Adding Tap and Zooming Animation",
+    ]),
     Section(
         id: 11,
         title: "11.",
@@ -130,7 +222,7 @@ let sections = [
     Section(
         id: 18,
         title: "18.",
-        name: "Budget App",
+        name: "MV Pattern: Budget App",
         description:
             "MV Pattern: Budget App - Setting Up Core Data and Adding Budget Categories",
         subSections: [
@@ -298,10 +390,68 @@ let sections = [
             "147. Deleting Data",
         ]
     ),
-    Section(id: 31, title: "31.", name: "Sections 18", description: ""),
-    Section(id: 32, title: "32.", name: "Sections 18", description: ""),
-    Section(id: 33, title: "33.", name: "Sections 18", description: ""),
-    Section(id: 34, title: "34.", name: "Sections 18", description: ""),
+    Section(
+        id: 31,
+        title: "31.",
+        name: "Core Data: Budget App",
+        description:
+            "Core Data: Budget App - Setting Up and Adding Budget Categories",
+        subSections: [
+            "148. What are we building?",
+            "149. Setting Up Core Data Stack",
+            "150. Adding Budget Category Model",
+            "151. Building the User Interface",
+            "152. Configuring Data for the Previews",
+            "153. Saving Budget",
+            "154. Displaying All Budgets on Screen",
+        ]
+    ),
+    Section(
+        id: 32,
+        title: "32.",
+        name: "Core Data: Budget App",
+        description: "Core Data: Budget App - Adding Expenses Relationship",
+        subSections: [
+            "155. Understanding One to Many Relationship",
+            "156. Adding Expense Entity and Configuring One to Many Relationship",
+            "157. Implementing BudgetDetailScreen",
+            "158. Adding Expense to a Budget",
+            "159. Displaying Expenses",
+            "160. Displaying Total and Remaining",
+            "161. NOTE: Refactoring Total and Remaining",
+            "162. Deleting Expense",
+        ]
+    ),
+    Section(
+        id: 33,
+        title: "33.",
+        name: "Core Data: Budget App",
+        description: "Core Data: Budget App - Adding Tags Relationship",
+        subSections: [
+            "163. Understanding Many to Many Relationship",
+            "164. Implementing Tag Model",
+            "165. Seeding Tags into the Database",
+            "166. Implement TagsView to Display and Select Tags",
+            "167. Assigning Tags to Expense",
+            "168. Displaying Tags for Expenses",
+        ]
+    ),
+    Section(
+        id: 34,
+        title: "34.",
+        name: "Core Data: Budget App - Filtering",
+        description: "Core Data: Budget App - Filtering",
+        subSections: [
+            "169. Filtering by Tags",
+            "170. Adding Expenses for Xcode Previews",
+            "171. Filtering by Price",
+            "172. Filtering by Title",
+            "173. Filter by Date",
+            "174. Implementing Sorting",
+            "175. Refactoring",
+            "176. Navigating to Filter Screen, Total Budget and Adding ContentUnavailableView",
+        ]
+    ),
     Section(id: 35, title: "35.", name: "Sections 18", description: ""),
     Section(id: 36, title: "36.", name: "Sections 18", description: ""),
     Section(id: 37, title: "37.", name: "Sections 18", description: ""),

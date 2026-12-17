@@ -14,11 +14,11 @@ extension String {
         let predicate = NSPredicate(format: "SELF MATCHES[c] %@", emailRegEx)
         return predicate.evaluate(with: self)
     }
-    
+
     var isNumeric: Bool {
         Double(self) != nil
     }
-    
+
     var isNotEmpty: Bool {
         !self.isEmpty
     }
@@ -34,8 +34,12 @@ extension String {
 
         return value < number
     }
-    
+
     var urlEncoded: String? {
         return addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed)
+    }
+
+    var isEmptyOrWhitespace: Bool {
+        trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
     }
 }

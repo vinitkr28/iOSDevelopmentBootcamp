@@ -5,22 +5,22 @@
 //  Created by Vinit Kumar on 09/12/26.
 //
 
-import Foundation
 import CoreData
+import Foundation
 
 class CoreDataManager {
-static let shared = CoreDataManager()
+    static let shared = CoreDataManager()
     private var persistentContainer: NSPersistentContainer
-    
-    private init(){
+
+    private init() {
         persistentContainer = NSPersistentContainer(name: "BudgetModel")
-        persistentContainer.loadPersistentStores{ description, error in
+        persistentContainer.loadPersistentStores { description, error in
             if let error {
                 fatalError("Unable to initialize Core Data stack \(error)")
             }
         }
     }
-    
+
     var viewContext: NSManagedObjectContext {
         persistentContainer.viewContext
     }

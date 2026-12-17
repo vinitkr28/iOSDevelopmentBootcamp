@@ -16,10 +16,41 @@ struct ContentView: View {
     var body: some View {
         List(ccc, id: \.self) { cc in
             NavigationLink(value: cc) {
-                Text(cc)
+                HStack(spacing: 10) {
+                    // Small accent icon to give each row some visual weight
+                    Image(systemName: "book.closed.fill")
+                        .font(.footnote)
+                        .foregroundStyle(.tint)
+                        .frame(width: 26, height: 26)
+                        .background(.tint.opacity(0.12), in: RoundedRectangle(cornerRadius: 6))
 
+                    Text(cc.capitalized)
+                        .font(.subheadline)
+                        .fontWeight(.medium)
+                }
+                .padding(.vertical, 2)
             }
-        }.navigationTitle("ddd")
+        }
+        .listStyle(.insetGrouped)
+        .contentMargins(.top, 0, for: .scrollContent)
+        .navigationTitle("Contents")
+        .navigationBarTitleDisplayMode(.inline)
+//        .toolbar {
+//            // Colored title: same inline size, with an indigo-to-purple gradient
+//            ToolbarItem(placement: .principal) {
+//                Text("Contents")
+//                    .font(.headline)
+//                    .fontWeight(.bold)
+//                    .foregroundStyle(
+//                        LinearGradient(
+//                            colors: [.indigo, .purple],
+//                            startPoint: .leading,
+//                            endPoint: .trailing
+//                        )
+//                    )
+//                    .accessibilityAddTraits(.isHeader)
+//            }
+//        }
             .navigationDestination(for: String.self) {
                 c in
                 SectionsScreen(title: "Sections")
