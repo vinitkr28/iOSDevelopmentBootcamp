@@ -31,6 +31,23 @@ class CoreDataProviderSection31 {
         movie.title = "Movie"
         movie.limit = 900
         movie.dateCreated = Date()
+        
+        let groceries = Budget(context: context)
+        groceries.title = "Groceries"
+        groceries.limit = 200
+        groceries.dateCreated = Date()
+        
+        let milk = Expense(context: context)
+        milk.title = "Milk"
+        milk.amount = 5.45
+        milk.dateCreated = Date()
+        groceries.addToExpenses(milk)
+        
+        let cookie = Expense(context: context)
+        cookie.title = "Cookie"
+        cookie.amount = 3.50
+        cookie.dateCreated = Date()
+        groceries.addToExpenses(cookie)
 
         do {
             try context.save()
