@@ -11,11 +11,12 @@ struct ContentView: View {
 
     let title: String
 
-    let ccc: [String] = ["one", "two"]
+    // First row: topic/content list. Second row: runnable samples/demos.
+    let columnHeaders: [String] = ["Topic", "Demo"]
 
     var body: some View {
-        List(ccc, id: \.self) { cc in
-            NavigationLink(value: cc) {
+        List(columnHeaders, id: \.self) { header in
+            NavigationLink(value: header) {
                 HStack(spacing: 10) {
                     // Small accent icon to give each row some visual weight
                     Image(systemName: "book.closed.fill")
@@ -24,7 +25,7 @@ struct ContentView: View {
                         .frame(width: 26, height: 26)
                         .background(.tint.opacity(0.12), in: RoundedRectangle(cornerRadius: 6))
 
-                    Text(cc.capitalized)
+                    Text(header.capitalized)
                         .font(.subheadline)
                         .fontWeight(.medium)
                 }
@@ -33,7 +34,7 @@ struct ContentView: View {
         }
         .listStyle(.insetGrouped)
         .contentMargins(.top, 0, for: .scrollContent)
-        .navigationTitle("Contents")
+        .navigationTitle("iOS Development")
         .navigationBarTitleDisplayMode(.inline)
 //        .toolbar {
 //            // Colored title: same inline size, with an indigo-to-purple gradient

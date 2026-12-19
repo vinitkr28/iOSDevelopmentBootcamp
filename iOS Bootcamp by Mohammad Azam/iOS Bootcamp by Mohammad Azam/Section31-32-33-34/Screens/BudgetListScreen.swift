@@ -56,7 +56,11 @@ struct View1: View {
         VStack {
             //            Text("Budget will be displayed here...")
             List(budgets) { budget in
-                BudgetCellView(budget: budget)
+                NavigationLink {
+                    BudgetDetailScreen(budget: budget)
+                } label: {
+                    BudgetCellView(budget: budget)
+                }
             }
 
         }.navigationTitle("Budget App")
@@ -107,7 +111,12 @@ struct View2: View {
         VStack {
             //            Text("Budget will be displayed here...")
             List(budgets) { budget in
-                BudgetCellView(budget: budget)
+                NavigationLink {
+                    BudgetDetailScreen(budget: budget)
+                } label: {
+                    BudgetCellView(budget: budget)
+                }
+
             }
 
         }.navigationTitle("Budget App")
@@ -141,16 +150,26 @@ struct View3: View {
                 )
             } else {
                 List(budgets) { budget in
-                    BudgetCellView(budget: budget)
-                        .listRowSeparator(.hidden)
-                        .listRowBackground(
-                            RoundedRectangle(
-                                cornerRadius: 14,
-                                style: .continuous
-                            )
-                            .fill(Color(.secondarySystemGroupedBackground))
-                            .padding(.vertical, 4)
-                        )
+                    NavigationLink(
+                        destination: {
+                            BudgetDetailScreen(budget: budget)
+                        },
+                        label: {
+                            BudgetCellView(budget: budget)
+                                .listRowSeparator(.hidden)
+                                .listRowBackground(
+                                    RoundedRectangle(
+                                        cornerRadius: 14,
+                                        style: .continuous
+                                    )
+                                    .fill(
+                                        Color(.secondarySystemGroupedBackground)
+                                    )
+                                    .padding(.vertical, 4)
+                                )
+                        }
+                    )
+
                 }
                 .listStyle(.plain)
                 .scrollContentBackground(.hidden)
