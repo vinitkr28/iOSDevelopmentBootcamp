@@ -21,4 +21,26 @@ extension Budget {
             return false
         }
     }
+
+    /*
+    var spent: Double {
+        guard let expenses = expenses as? Set<Expense> else {
+            return 0
+        }
+        return expenses.reduce(0) { result, expense in
+            expense.amount + result
+        }
+    }
+     */
+    
+    var spent: Double {
+    guard let expenses = expenses as? Set<Expense> else { return 0 }
+    return expenses.reduce(0) { total, expense in
+    return total + (expense.amount * Double(expense.quantity))
+    }
+    }
+
+    var remaining: Double {
+        limit - spent
+    }
 }
