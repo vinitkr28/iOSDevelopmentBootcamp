@@ -1,0 +1,23 @@
+//
+//  Section39ContentView.swift
+//  iOS Bootcamp by Mohammad Azam
+//
+//  Created by Vinit Kumar on 24/12/26.
+//
+
+import SwiftUI
+
+struct Section39ContentView: View {
+
+    let section: Section
+
+    var body: some View {
+        MovieListScreen()
+    }
+}
+
+#Preview {
+    NavigationStack {
+        Section39ContentView(section: sections.first { $0.id == 39 }!)
+    }
+}

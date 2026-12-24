@@ -111,12 +111,18 @@ let sections = [
             "34. Displaying Images",
         ]
     ),
-    Section(id: 10, title: "10.", name: "Building List and Navigation", description: "Swift Fundamentals - Building List and Navigation", subSections: [
-        "35. Displaying Hikes in a SwiftUI List",
-        "36. Adding Navigation",
-        "37. Implementing Hike Detail Screen",
-        "38. Adding Tap and Zooming Animation",
-    ]),
+    Section(
+        id: 10,
+        title: "10.",
+        name: "Building List and Navigation",
+        description: "Swift Fundamentals - Building List and Navigation",
+        subSections: [
+            "35. Displaying Hikes in a SwiftUI List",
+            "36. Adding Navigation",
+            "37. Implementing Hike Detail Screen",
+            "38. Adding Tap and Zooming Animation",
+        ]
+    ),
     Section(
         id: 11,
         title: "11.",
@@ -452,31 +458,230 @@ let sections = [
             "176. Navigating to Filter Screen, Total Budget and Adding ContentUnavailableView",
         ]
     ),
-    Section(id: 35, title: "35.", name: "Sections 18", description: ""),
-    Section(id: 36, title: "36.", name: "Sections 18", description: ""),
-    Section(id: 37, title: "37.", name: "Sections 18", description: ""),
-    Section(id: 38, title: "38.", name: "Sections 18", description: ""),
-    Section(id: 39, title: "39.", name: "Sections 18", description: ""),
-    Section(id: 40, title: "40.", name: "Sections 18", description: ""),
-    Section(id: 41, title: "41.", name: "Sections 18", description: ""),
-    Section(id: 42, title: "42.", name: "Sections 18", description: ""),
-    Section(id: 43, title: "43.", name: "Sections 18", description: ""),
-    Section(id: 44, title: "44.", name: "Sections 18", description: ""),
-    Section(id: 45, title: "45.", name: "Sections 18", description: ""),
-    Section(id: 46, title: "46.", name: "Sections 18", description: ""),
-    Section(id: 47, title: "47.", name: "Sections 18", description: ""),
-    Section(id: 48, title: "48.", name: "Sections 18", description: ""),
-    Section(id: 49, title: "49.", name: "Sections 18", description: ""),
-    Section(id: 50, title: "50.", name: "Sections 18", description: ""),
-    Section(id: 51, title: "51.", name: "Sections 18", description: ""),
-    Section(id: 52, title: "52.", name: "Sections 18", description: ""),
-    Section(id: 53, title: "53.", name: "Sections 18", description: ""),
-    Section(id: 54, title: "54.", name: "Sections 18", description: ""),
-    Section(id: 55, title: "55.", name: "Sections 18", description: ""),
-    Section(id: 56, title: "56.", name: "Sections 18", description: ""),
-    Section(id: 57, title: "57.", name: "Sections 18", description: ""),
-    Section(id: 58, title: "58.", name: "Sections 18", description: ""),
-    Section(id: 59, title: "59.", name: "Sections 18", description: ""),
-    Section(id: 60, title: "60.", name: "Sections 18", description: ""),
-    Section(id: 61, title: "61.", name: "Sections 18", description: ""),
+    Section(
+        id: 35,
+        title: "35.",
+        name: "Core Data: Migrations",
+        description: "Core Data: Migrations",
+        subSections: [
+            "177. What are Migrations?",
+            "178. Simple Migration",
+            "179. FIX - Budget Spent Property",
+            "180. Custom Migration (Understanding the Scenario)",
+            "181. Custom Migration (Performing Migration)",
+            "182. Rollback Changes",
+        ]
+    ),
+    Section(
+        id: 36,
+        title: "36.",
+        name: "Updating Expenses",
+        description: "Core Data: Updating Expenses",
+        subSections: [
+            "183. Updating Expenses Option 1",
+            "184. Updating Expenses Options 2",
+            "185. Updating Expenses Option 3",
+        ]
+    ),
+    Section(
+        id: 37,
+        title: "37.",
+        name: "Syncing Core Data with CloudKit",
+        description: "Syncing Core Data with CloudKit",
+        subSections: [
+            "186. Configuring iCloud",
+            "187. Fixing Issues and Following iCloud Requirements for Core Data Models",
+            "188. Checking Expense Title is Unique",
+            "189. FIX - Expense Exist Function",
+            "190. Demo of iCloud Integration on iPhone and iPad",
+
+        ]
+    ),
+    Section(
+        id: 38,
+        title: "38.",
+        name: "Core Data: Transformable Types",
+        description: "Core Data: Transformable Types",
+        subSections: [
+            "191. Understanding the Starter Project",
+            "192. Adding the Data Model",
+            "193. Saving Room",
+            "194. Implementing Transformer",
+            "195. Displaying all Rooms",
+        ]
+    ),
+    Section(
+        id: 39,
+        title: "39.",
+        name: "Getting Started",
+        description: "SwiftData Getting Started",
+        subSections: [
+            "196. Saving a Movie",
+            "197. Fetching and Displaying Movies",
+            "198. Debugging SwiftData",
+            "199. Deleting a Movie",
+            "200. Updating a Movie",
+            "201. Resources",
+        ]
+    ),
+    Section(
+        id: 40,
+        title: "40.",
+        name: "One-to-Many Relationship",
+        description: "SwiftData: One-to-Many Relationship",
+        subSections: [
+            "202. NOTE: Xcode 15 Beta 6 Changes",
+            "203. Understanding One-to-Many Relationship",
+            "204. Adding Review Model and Configuring Relationship",
+            "205. Saving Review",
+            "206. NOTE: context.save vs context.insert",
+            "207. Displaying all Reviews for a Movie",
+            "208. Deleting Review",
+            "209. FIX: Deleting Review",
+        ]
+    ),
+    Section(
+        id: 41,
+        title: "41.",
+        name: "Many-to-Many Relationship",
+        description: "SwiftData: Many-to-Many Relationship",
+        subSections: [
+            "210. Understanding Many-to-Many Relationship",
+            "211. Adding Actor Model and Configuring Relationship",
+            "212. Saving a New Actor",
+            "213. Displaying All Actors",
+            "214. Selecting Actors When Adding a New Movie",
+            "215. Displaying Actors for a Movie",
+            "216. Allowing Existing Actors to Select their Movies",
+            "217. FIX - Adding Movie After Deleting Causes an Error",
+        ]
+    ),
+    Section(
+        id: 42,
+        title: "42.",
+        name: "Understanding Quiries",
+        description: "SwiftData: Understanding Quiries",
+        subSections: [
+            "218. IMPORTANT: Xcode 15 Updates for @Relationship and @Query",
+            "219. Understanding @Query Property Wrapper",
+            "220. Implementing Enum Based Sheets",
+            "221. Creating the User Interface to Support Filter Screen",
+            "222. Filter by Movie Title",
+            "223. NOTE: Update about @Transient Macro",
+            "224. Using @Transient Macro to Display Actors and Reviews Count for a Movie",
+            "225. Filter by Reviews Count",
+            "226. Filter by Actors Count",
+        ]
+    ),
+
+    Section(
+        id: 43,
+        title: "43.",
+        name: "Versioning/Migrations",
+        description: "SwiftData: Versioning/Migrations",
+        subSections: [
+            "227. What is Versioning?",
+            "228. Xcode 15 Beta 5 - Changes",
+            "229. Custom Migration (Unique Constraint on Movie Names)",
+            "230. Lightweight Migration (Changing Property Names)",
+        ]
+    ),
+
+    Section(
+        id: 44,
+        title: "44.",
+        name: "Presisting Genre and Performing Filters Based by Genre",
+        description:
+            "SwiftData: Presisting Genre and Performing Filters Based by Genre",
+        subSections: [
+            "231. Understanding the Starter Project",
+            "232. Implementing Genre Model",
+            "233. Saving Genre",
+            "234. Filtering Movies Based on Genre (Discovering Issues with Genre Enum)",
+            "235. Filtering Movies Based on Genre (Using GenreId for Filter)",
+            "236. Filtering Movies and Persisting State of the Filters",
+        ]
+    ),
+    Section(
+        id: 45,
+        title: "45.",
+        name: "Presisting and Displaying Transformable Properties in SwiftData",
+        description:
+            "SwiftData: Presisting and Displaying Transformable Properties in SwiftData",
+        subSections: [
+            "237. What we will be building?",
+            "238. Implementing the Room Model",
+            "239. Implementing UIColorTransformer",
+            "240. Setting Up User Interface (ColorSelector)",
+            "241. Persisting Room Using SwiftData",
+            "242. Displaying All Rooms",
+        ]
+    ),
+    Section(
+        id: 46,
+        title: "46.",
+        name: "Testing",
+        description: "SwiftData: Testing",
+        subSections: [
+            "243. Understanding the Starter Project",
+            "244. Setting Up Test Project and Writing Your First Test",
+            "245. Writing Tests to Calculate Budget Total and Remaining Amount",
+            "246. Setting Up Project for End-to-End Testing",
+            "247. Writing End-to-End Test for BudgetCategory and Transaction Flow",
+        ]
+    ),
+    Section(
+        id: 47,
+        title: "47.",
+        name: "Syncing Data with iCloud Using CloudKit",
+        description: "SwiftData: Syncing Data with iCloud Using CloudKit",
+        subSections: [
+            "248. What we will be building?",
+            "249. Persisting and Displaying Vegetables",
+            "250. Adding Notes Relationship",
+            "251. Managing Xcode Previews and Displaying Notes for Vegetable",
+            "252. Configuring CloudKit",
+            "253. Resolving CloudKit Errors",
+            "254. Live Syncing for Vegetables and Notes",
+        ]
+    ),
+    Section(
+        id: 48,
+        title: "48.",
+        name: "Integrating SwiftData with UIKit Applications",
+        description: "SwiftData: Integrating SwiftData with UIKit Applications",
+        subSections: [
+            "255. Apple's Documentation on Using Non SwiftUI Framework",
+            "256. Tour of the Starter Project",
+            "257. Setting Up the Model Container",
+            "258. Adding a New Todo Item",
+            "259. Displaying Todo Items",
+        ]
+    ),
+    Section(
+        id: 49,
+        title: "49.",
+        name: "Storing Binary Data Using SwiftData",
+        description: "SwiftData: Storing Binary Data Using SwiftData",
+        subSections: [
+            "260. Tour of the Starter Project",
+            "261. Saving Binary Data (Images)",
+            "262. Displaying Images",
+            "263. Behind the Scenes (Debugging SwiftData)",
+            "264. Credit for Images",
+        ]
+    ),
+
+    Section(id: 50, title: "50.", name: "", description: ""),
+    Section(id: 51, title: "51.", name: "", description: ""),
+    Section(id: 52, title: "52.", name: "", description: ""),
+    Section(id: 53, title: "53.", name: "", description: ""),
+    Section(id: 54, title: "54.", name: "", description: ""),
+    Section(id: 55, title: "55.", name: "", description: ""),
+    Section(id: 56, title: "56.", name: "", description: ""),
+    Section(id: 57, title: "57.", name: "", description: ""),
+    Section(id: 58, title: "58.", name: "", description: ""),
+    Section(id: 59, title: "59.", name: "", description: ""),
+    Section(id: 60, title: "60.", name: "", description: ""),
+    Section(id: 61, title: "61.", name: "", description: ""),
 ]

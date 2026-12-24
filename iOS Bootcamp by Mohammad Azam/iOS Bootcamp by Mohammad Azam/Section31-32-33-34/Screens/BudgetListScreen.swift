@@ -16,11 +16,18 @@ struct BudgetListScreen: View {
 
     @FetchRequest(sortDescriptors: []) private var budgets:
         FetchedResults<Budget>
+    
+    private var total: Double {
+        budgets.reduce(0) { limit, budget in
+            budget.limit + limit
+        }
+    }
 
     var body: some View {
-        View3(budgets: budgets)
+        View3(budgets: budgets, total: total)
     }
 }
+
 
 /*
 struct BudgetCellView: View {
@@ -52,6 +59,8 @@ struct View1: View {
 
     let budgets: FetchedResults<Budget>
     @State private var isPressed: Bool = false
+    @State private var isFilterPresented: Bool = false
+    
     var body: some View {
         VStack {
             //            Text("Budget will be displayed here...")
@@ -63,7 +72,13 @@ struct View1: View {
                 }
             }
 
-        }.navigationTitle("Budget App")
+        }
+        .overlay(alignment: .bottom, content: {
+            Button("Filter") {
+                isFilterPresented = true
+            }.buttonStyle(.borderedProminent).tint(.gray)
+        })
+        .navigationTitle("Budget App")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 // Styled title: same title size as before, with a green gradient and rounded design
@@ -99,13 +114,18 @@ struct View1: View {
             .sheet(isPresented: $isPressed) {
                 AddBudgetScreen()
             }
+            .sheet(isPresented: $isFilterPresented, content: {
+                FilterScreen()
+            })
     }
 }
 
 struct View2: View {
 
+    let total: Double
     let budgets: FetchedResults<Budget>
     @State private var isPressed: Bool = false
+    @State private var isFilterPresented: Bool = false
 
     var body: some View {
         VStack {
@@ -119,7 +139,13 @@ struct View2: View {
 
             }
 
-        }.navigationTitle("Budget App")
+        }
+        .overlay(alignment: .bottom, content: {
+            Button("Filter") {
+                isFilterPresented = true
+            }.buttonStyle(.borderedProminent).tint(.gray)
+        })
+        .navigationTitle("Budget App")
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button("Add Budget") {
@@ -130,13 +156,24 @@ struct View2: View {
             .sheet(isPresented: $isPressed) {
                 AddBudgetScreen()
             }
+            .sheet(isPresented: $isFilterPresented, content: {
+                FilterScreen()
+            })
     }
 }
 
 struct View3: View {
 
     let budgets: FetchedResults<Budget>
+    let total: Double
+    
     @State private var isPressed: Bool = false
+    @State private var isFilterPresented: Bool = false
+
+    // Pushed NavigationLink destinations inherit the NavigationStack's environment
+    // (the app-root context for a different model), not this screen's. Capture the
+    // correct context here and re-inject it into the destination.
+    @Environment(\.managedObjectContext) private var context
 
     var body: some View {
         Group {
@@ -149,10 +186,19 @@ struct View3: View {
                     )
                 )
             } else {
-                List(budgets) { budget in
+                List{
+                    HStack {
+                        Spacer()
+                        Text("Total Limit")
+                        Text(total, format: .currency(code: Locale.currentCode))
+                        Spacer()
+                    }.font(.headline)
+                    
+                ForEach(budgets) { budget in
                     NavigationLink(
                         destination: {
                             BudgetDetailScreen(budget: budget)
+                                .environment(\.managedObjectContext, context)
                         },
                         label: {
                             BudgetCellView(budget: budget)
@@ -169,14 +215,19 @@ struct View3: View {
                                 )
                         }
                     )
-
-                }
+                    
+                }}
                 .listStyle(.plain)
                 .scrollContentBackground(.hidden)
             }
         }
         .background(Color(.systemGroupedBackground))
         .tint(.green)
+        .overlay(alignment: .bottom, content: {
+            Button("Filter") {
+                isFilterPresented = true
+            }.buttonStyle(.borderedProminent).tint(.gray)
+        })
         .navigationTitle("Budget App")
         .navigationBarTitleDisplayMode(.large)
         .toolbar {
@@ -191,5 +242,9 @@ struct View3: View {
         .sheet(isPresented: $isPressed) {
             AddBudgetScreen()
         }
+        .sheet(isPresented: $isFilterPresented, content: {
+            NavigationStack {
+                FilterScreen() }
+        })
     }
 }
