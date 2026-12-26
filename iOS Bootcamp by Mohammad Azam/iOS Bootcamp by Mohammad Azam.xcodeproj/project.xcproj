@@ -22,8 +22,8 @@
           "target": "iOS Bootcamp by Mohammad Azam E2EUITests",
           "inclusions": [
             "Extensions/String+Extensions.swift",
-            "Section26/Clients/HTTPClient.swift",
-            "Section26/Models/Movie.swift",
+            "iOS  By Mohammad Azam/Section26/Clients/HTTPClient.swift",
+            "iOS  By Mohammad Azam/Section26/Models/Movie.swift",
           ],
         },
       ],

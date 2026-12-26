@@ -8,16 +8,17 @@
 import SwiftData
 import SwiftUI
 
-struct S41AddMovieScreen: View {
+struct S42AddMovieScreen: View {
 
     @Environment(\.dismiss) private var dismiss
     @Environment(\.modelContext) private var context
 
     @State private var title: String = ""
     @State private var year: Int?
+    @State private var selectedActor: Set<S42Actor> = []
 
     private var isValidForm: Bool {
-        !title.isEmptyOrWhitespace && year != nil
+        !title.isEmptyOrWhitespace && year != nil && !selectedActor.isEmpty
     }
 
     var body: some View {
@@ -26,7 +27,18 @@ struct S41AddMovieScreen: View {
             TextField("Year", value: $year, format: .number).keyboardType(
                 .numberPad
             )
-        }.toolbar {
+
+            SwiftUI.Section("Select Actors") {
+                S42ActorSelectionView(selectedActors: $selectedActor)
+            }
+        }
+        .onChange(of: selectedActor) {
+            print(
+                "selectedActor(\(selectedActor.count)): \(selectedActor.map(\.name))"
+            )
+        }
+        .navigationTitle("Add Movie")
+        .toolbar {
             ToolbarItem(
                 placement: .topBarLeading,
                 content: {
@@ -47,23 +59,30 @@ struct S41AddMovieScreen: View {
                         action: {
                             guard let year = year else { return }
 
-                            let movie = S41Movie(title: title, year: year)
+                            let movie = S42Movie(title: title, year: year)
+                            movie.actors = Array(selectedActor)
+
+                            selectedActor.forEach { actor in
+                                actor.movies.append(movie)
+                                context.insert(actor)
+                            }
 
                             context.insert(movie)
 
+                            //Save context can be ignored 
                             do {
                                 try context.save()
 
                             } catch {
                                 print(error)
                             }
+                            
                             dismiss()
                         }
                     ).disabled(!isValidForm)
                 }
             )
         }
-        .navigationTitle("Add Movie")
     }
 }
 

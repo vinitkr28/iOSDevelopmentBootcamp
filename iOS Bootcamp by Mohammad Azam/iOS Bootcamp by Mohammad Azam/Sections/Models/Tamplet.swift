@@ -672,15 +672,138 @@ let sections = [
         ]
     ),
 
-    Section(id: 50, title: "50.", name: "", description: ""),
-    Section(id: 51, title: "51.", name: "", description: ""),
-    Section(id: 52, title: "52.", name: "", description: ""),
-    Section(id: 53, title: "53.", name: "", description: ""),
-    Section(id: 54, title: "54.", name: "", description: ""),
-    Section(id: 55, title: "55.", name: "", description: ""),
-    Section(id: 56, title: "56.", name: "", description: ""),
-    Section(id: 57, title: "57.", name: "", description: ""),
-    Section(id: 58, title: "58.", name: "", description: ""),
+    Section(
+        id: 50,
+        title: "50.",
+        name: "Getting Started",
+        description: "MapKit: Getting Started",
+        subSections: [
+            "265. Displaying Map",
+            "266. Adding Marker to the Map",
+            "267. Adding Custom Annotation to the Map",
+            "268. Configuring Different Map Styles",
+        ]
+    ),
+    Section(
+        id: 51,
+        title: "51.",
+        name: "User Location",
+        description: "MapKit: User Location",
+        subSections: [
+            "269. Displaying User's Current Location",
+            "270. Refactoring",
+            "271. Zooming into the Current User's Location",
+            "272. NOTE: Errors in the Output Window",
+            "273. Configuring App for Always Authorization",
+            "274. Dynamically Setting the Camera to Different Positions",
+            "275. Adding UserLocationButton, Compass and ScaleView to the Map",
+            "276. Simulating Locations in iPhone Simulator",
+            "277. FIX: Implementing CLLocationManager Authorization Event",
+        ]
+    ),
+    Section(
+        id: 52,
+        title: "52.",
+        name: "Finding User's Location and Setting Up Interface",
+        description:
+            "MapKit: NearMe App - Finding User's Location and Setting Up Interface",
+        subSections: [
+            "278. What we will be building?",
+            "279. Adding Map and Search TextField",
+            "280. Implementing LocationManager",
+            "281. Implementing LocationError",
+            "282. Displaying User's Location",
+            "283. Zooming into User's Location",
+        ]
+    ),
+    Section(
+        id: 53,
+        title: "53.",
+        name: "Finding Places Nearby Using MKLocalSearch",
+        description:
+            "MapKit: NearMe App - Finding Places Nearby Using MKLocalSearch",
+        subSections: [
+            "284. Adding MKLocalSearch Function to Search Nearby Places",
+            "285. Displaying Search Results on the Map",
+            "286. Displaying Search Results in a List",
+            "287. Previewing MapItem Data",
+        ]
+    ),
+    Section(
+        id: 54,
+        title: "54.",
+        name: "Showing Place Details & Drawing Route on Map",
+        description:
+            "MapKit: NearMe App - Showing Place Details & Drawing Route on Map",
+        subSections: [
+            "288. Implementing SearchOptionView",
+            "289. Refactoring",
+            "290. Sorting Places Based on Distance",
+            "291. Displaying Distance Values in PlaceView",
+            "292. Selecting MapItem and Implementing Display Modes",
+            "293. Implementing SelectedPlaceDetailView",
+        ]
+    ),
+    Section(
+        id: 55,
+        title: "55.",
+        name: "Routing, ActionButtons and LookAroundPreview",
+        description:
+            "MapKit: NearMe App - Routing, ActionButtons and LookAroundPreview",
+        subSections: [
+            "294. Selecting MapItem Using PlaceListView",
+            "295. Implementing LookAroundPreview",
+            "296. Adding Route",
+            "297. Hiding the LookAroundPreview Based on Selected Presentation Detent",
+        ]
+    ),
+    Section(
+        id: 56,
+        title: "56.",
+        name: "Adding Action Buttons",
+        description: "MapKit: NearMe App - Adding Action Buttons",
+        subSections: [
+            "298. Adding ActionButtons to the SelectedPlaceDetailView",
+            "299. Opening Destination in Apple Maps",
+            "300. Implementing Call Button",
+            "301. Resource: Hiding the Call Button When Phone Number is Not Available",
+        ]
+    ),
+    Section(
+        id: 57,
+        title: "57.",
+        name: "Setup and Displaying Annotations on the Map",
+        description:
+            "MapKit: Restroom Finder - Setup and Displaying Annotations on the Map",
+        subSections: [
+            "302. What we will be building?",
+            "303. Refuge Restrooms API",
+            "304. Downloading the Starter Project",
+            "305. Implementing Restroom Model",
+            "306. Implementing HTTP Client",
+            "307. Adding HTTP Client to Environment Values",
+            "308. Displaying Markers on the Map",
+            "309. Mocking HTTP Client",
+            "310. Displaying Custom Annotations on the Map",
+            "311. Searching Restrooms based on Region",
+            "312. Implementing RestroomDetailView",
+            "313. Showing Amenities for Restrooms",
+            "314. Open Maps for Directions",
+        ]
+    ),
+    Section(
+        id: 58,
+        title: "58.",
+        name: "",
+        description: "MapKit: Region Monitoring Using CLMonitor",
+        subSections: [
+            "315. Understanding the Starter Project",
+            "316. Creating Regions Using MapCircle",
+            "317. Start Monitoring Regions",
+            "318. Updating User Interface When Entered into Region",
+        ]
+    ),
+
     Section(id: 59, title: "59.", name: "", description: ""),
     Section(id: 60, title: "60.", name: "", description: ""),
     Section(id: 61, title: "61.", name: "", description: ""),

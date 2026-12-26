@@ -1,0 +1,11 @@
+
+5944188_1.json
+https: // www.udemy.com/api-2.0/courses/the-ultimate-60-hours-ios-development-bootcamp/
+
+
+5944188_2.json
+https: // www.udemy.com/api-2.0/courses/5944188/public-curriculum-items/?page_size=100
+
+
+5944188_3.json
+https: // www.udemy.com/api-2.0/courses/5944188/cached-subscriber-curriculum-items/?page_size=1000
