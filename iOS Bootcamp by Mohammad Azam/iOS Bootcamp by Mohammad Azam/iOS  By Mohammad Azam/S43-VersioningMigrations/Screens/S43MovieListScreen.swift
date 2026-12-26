@@ -8,7 +8,7 @@
 import SwiftData
 import SwiftUI
 
-enum Sheets: Identifiable {
+enum SheetsS43: Identifiable {
     case addMovie
     case addActor
     case showFilter
@@ -18,29 +18,29 @@ enum Sheets: Identifiable {
     }
 }
 
-struct S42MovieListScreen: View {
+struct S43MovieListScreen: View {
 
     @Environment(\.modelContext) private var context
 
     /*
-    @Query(filter: #Predicate<S42Movie> { $0.title.contains("Golmaal") }) private var movies: [S42Movie]
-    @Query(filter: #Predicate<S42Movie> { $0.year > 2023 }) private var movies: [S42Movie]
-    @Query(filter: #Predicate<S42Movie> { $0.actors > 1 }) private var movies: [S42Movie] // movies having multiple actors
+    @Query(filter: #Predicate<S43Movie> { $0.title.contains("Golmaal") }) private var movies: [S43Movie]
+    @Query(filter: #Predicate<S43Movie> { $0.year > 2023 }) private var movies: [S43Movie]
+    @Query(filter: #Predicate<S43Movie> { $0.actors > 1 }) private var movies: [S43Movie] // movies having multiple actors
     */
      
-    @Query(sort: \S42Movie.title, order: .forward) private var movies: [S42Movie]
-    @Query(sort: \S42Actor.name, order: .forward) private var actors: [S42Actor]
+    @Query(sort: \S43Movie.title, order: .forward) private var movies: [S43Movie]
+    @Query(sort: \S43Actor.name, order: .forward) private var actors: [S43Actor]
 
 //    @State private var isAddMoviePresented: Bool = false
 //    @State private var isActorPresented: Bool = false
     @State private var actorName: String = ""
     
-    @State private var filterOption: FilterOption = .none
+    @State private var filterOption: FilterOptionS43 = .none
     
-    @State private var activeSheet: Sheets?
+    @State private var activeSheet: SheetsS43?
 
     private func saveActor() {
-        let actor = S42Actor(name: actorName)
+        let actor = S43Actor(name: actorName)
         context.insert(actor)
         actorName = ""
         // Close only the sheet; `dismiss()` here would dismiss this screen itself
@@ -57,11 +57,11 @@ struct S42MovieListScreen: View {
                     activeSheet = .showFilter
                 }
             }
-//            S42MovieListView()
-            S42MovieListView(filterOption: filterOption)
+//            S43MovieListView()
+            S43MovieListView(filterOption: filterOption)
             
             Text("Actors").font(.headline)
-            S42ActorListView(actors: actors)
+            S43ActorListView(actors: actors)
             
         }
         .padding()
@@ -98,7 +98,7 @@ struct S42MovieListScreen: View {
             switch activeSheet {
             case .addMovie:
                 NavigationStack {
-                    S42AddMovieScreen()
+                    S43AddMovieScreen()
                 }
             case .addActor:
                 Text("Add Actor").font(.largeTitle)
@@ -113,43 +113,16 @@ struct S42MovieListScreen: View {
             case .showFilter:
 //                Text("Show Filter Screen")
                 NavigationStack{
-                    S42FilterSelectionScreen(filterOption: $filterOption)
+                    S43FilterSelectionScreen(filterOption: $filterOption)
                 }
             }
             
         })
-        /*
-        .sheet(
-            isPresented: $isAddMoviePresented,
-            content: {
-                NavigationStack {
-                    S42AddMovieScreen()
-                }
-            }
-        )
-        .sheet(
-            isPresented: $isActorPresented,
-            content: {
-                NavigationStack {
-                    Text("Add Actor").font(.largeTitle)
-                    TextField("Actor name", text: $actorName)
-                        .textFieldStyle(.roundedBorder)
-                        .presentationDetents([.fraction(0.25)])
-                        .padding()
-
-                    Button("Save") {
-                        isActorPresented = false
-                        saveActor()
-                    }
-                }
-            }
-        )
-        */
     }
 }
 
 #Preview {
     NavigationStack {
-        S42MovieListScreen().modelContainer(for: [S41Movie.self, S41Review.self, S41Actor.self,])
+        S43MovieListScreen().modelContainer(for: [S43Movie.self, S43Review.self, S43Actor.self,])
     }
 }

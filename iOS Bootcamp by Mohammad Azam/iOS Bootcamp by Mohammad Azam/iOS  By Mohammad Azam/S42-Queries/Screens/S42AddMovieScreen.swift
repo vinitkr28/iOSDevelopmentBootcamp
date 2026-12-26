@@ -88,6 +88,6 @@ struct S42AddMovieScreen: View {
 
 #Preview {
     NavigationStack {
-        S41AddMovieScreen().modelContainer(for: [S41Movie.self])
+        S42AddMovieScreen().modelContainer(for: [S41Movie.self])
     }
 }

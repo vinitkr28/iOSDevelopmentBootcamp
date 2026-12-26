@@ -50,6 +50,6 @@ struct S42ReviewListView: View {
         S42Review(subject: "Subject 2", body: "Body 3"),
     ]
     S42ReviewListView(movie: movie).modelContainer(for: [
-        S42Review.self, S41Movie.self,
+        S42Review.self, S42Movie.self,
     ])
 }
