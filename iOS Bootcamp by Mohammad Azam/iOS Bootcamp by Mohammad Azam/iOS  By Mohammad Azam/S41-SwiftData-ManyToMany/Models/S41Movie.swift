@@ -16,6 +16,12 @@ final class S41Movie {
     @Relationship(deleteRule: .cascade, inverse: \S41Review.movie)
     var reviews:[S41Review] = []
     
+    @Relationship(deleteRule: .noAction, inverse: \S41Actor.movies)
+    var actors:[S41Actor] = []
+    
+//    @Relationship(deleteRule: .nullify, inverse: \S41Actor.movies)
+//    var actors:[S41Actor] = []
+    
 
     init(title: String, year: Int) {
         self.title = title

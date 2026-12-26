@@ -8,11 +8,11 @@
 import SwiftData
 import SwiftUI
 
-struct S41MovieDetailScreen: View {
+struct S42MovieDetailScreen: View {
 
     @Environment(\.modelContext) private var context
 
-    let movie: S41Movie
+    let movie: S42Movie
 
     @State private var title: String = ""
     @State private var year: Int?
@@ -21,7 +21,9 @@ struct S41MovieDetailScreen: View {
     var body: some View {
         Form {
             TextField("Title", text: $title)
-            TextField("Year", value: $year, format: .number).keyboardType(.numberPad)
+            TextField("Year", value: $year, format: .number).keyboardType(
+                .numberPad
+            )
             Button("Update") {
                 guard let year = year else { return }
 
@@ -47,15 +49,24 @@ struct S41MovieDetailScreen: View {
                         )
                     }
                 )
-                
+
                 if movie.reviews.isEmpty {
-                        ContentUnavailableView {
-                            Text("No reviews")
-                        }
-                    } else {
-                        S41ReviewListView(movie: movie)
+                    ContentUnavailableView {
+                        Text("No reviews")
                     }
-                
+                } else {
+                    S42ReviewListView(movie: movie)
+                }
+
+            }
+            SwiftUI.Section("Actors") {
+                if movie.actors.isEmpty {
+                    Text("No actors available.")
+                } else {
+                    List(movie.actors) { actor in
+                        S42ActorCellView(actor: actor)
+                    }
+                }
             }
         }.onAppear {
             title = movie.title
@@ -65,24 +76,24 @@ struct S41MovieDetailScreen: View {
             isPresented: $showReviewScreen,
             content: {
                 NavigationStack {
-                    S41AddReviewScreen(movie: movie)
+                    S42AddReviewScreen(movie: movie)
                 }
             }
         )
     }
 }
 
-struct S41MovieDetailContainerScreen: View {
+struct S42MovieDetailContainerScreen: View {
     @Environment(\.modelContext) private var context
-    @State private var movie: S41Movie?
+    @State private var movie: S42Movie?
 
     var body: some View {
         ZStack {
             if let movie {
-                S41MovieDetailScreen(movie: movie)
+                S42MovieDetailScreen(movie: movie)
             }
         }.onAppear {
-            movie = S41Movie(title: "Spiderman", year: 2023)
+            movie = S42Movie(title: "Spiderman", year: 2023)
             context.insert(movie!)
         }
     }
@@ -90,6 +101,6 @@ struct S41MovieDetailContainerScreen: View {
 
 #Preview {
     NavigationStack {
-        S41MovieDetailContainerScreen().modelContainer(for: [S41Movie.self])
+        S42MovieDetailContainerScreen().modelContainer(for: [S42Movie.self])
     }
 }

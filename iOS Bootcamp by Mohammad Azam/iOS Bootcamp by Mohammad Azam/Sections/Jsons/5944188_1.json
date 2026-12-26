@@ -1,0 +1,46 @@
+{
+    "_class": "course",
+    "id": 5944188,
+    "title": "The Ultimate 70+ Hours iOS Development Bootcamp",
+    "url": "/course/the-ultimate-60-hours-ios-development-bootcamp/",
+    "is_paid": true,
+    "price": "₹3,199.00",
+    "price_detail": {
+        "amount": 3199,
+        "currency": "INR",
+        "price_string": "₹3,199.00",
+        "currency_symbol": "₹"
+    },
+    "price_serve_tracking_id": "1TEE4rXLRPSZKIvz7wYhww",
+    "visible_instructors": [
+        {
+            "_class": "user",
+            "id": 14044590,
+            "title": "Mohammad Azam",
+            "name": "Mohammad",
+            "display_name": "Mohammad Azam",
+            "job_title": "Apple Featured iOS Developer and iOS Instructor",
+            "image_50x50":
+                "https://img-c.udemycdn.com/user/50x50/14044590_270b_3.jpg",
+            "image_100x100":
+                "https://img-c.udemycdn.com/user/100x100/14044590_270b_3.jpg",
+            "initials": "MA",
+            "url": "/user/mohammad-azam-2/"
+        }
+    ],
+    "image_125_H": "https://img-c.udemycdn.com/course/125_H/5944188_b816_2.jpg",
+    "image_240x135":
+        "https://img-c.udemycdn.com/course/240x135/5944188_b816_2.jpg",
+    "is_practice_test_course": false,
+    "image_480x270":
+        "https://img-c.udemycdn.com/course/480x270/5944188_b816_2.jpg",
+    "published_title": "the-ultimate-60-hours-ios-development-bootcamp",
+    "tracking_id": "O_IdDKSNR3OkkH4oWBvtMQ",
+    "locale": {
+        "_class": "locale",
+        "locale": "en_US",
+        "title": "English (US)",
+        "english_title": "English (US)",
+        "simple_english_title": "English"
+    }
+}

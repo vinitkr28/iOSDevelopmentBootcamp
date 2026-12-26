@@ -1,0 +1,1917 @@
+{
+    "count": 735,
+    "next":
+        "https://www.udemy.com/api-2.0/courses/5944188/" "public-curriculum-items/?page=2&page_size=100",
+    "previous": null,
+    "results": [
+        {
+            "_class": "chapter",
+            "id": 10399448,
+            "created": "2024-04-30T01:06:01Z",
+            "sort_order": 739,
+            "title": "Introduction",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 45766887,
+            "title": "Introduction",
+            "created": "2024-09-10T22:31:09Z",
+            "description": "",
+            "title_cleaned": "introduction",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": true,
+            "asset": {
+                "_class": "asset",
+                "id": 59156539,
+                "asset_type": "Video",
+                "title": "new-promo.mp4",
+                "created": "2024-09-10T22:31:55Z"
+            },
+            "sort_order": 738,
+            "can_be_previewed": true
+        },
+        {
+            "_class": "lecture",
+            "id": 51285763,
+            "title": "IMPORTANT: Migrating Glitch API to Heroku",
+            "created": "2025-07-06T14:32:20Z",
+            "description": "",
+            "title_cleaned": "important-updated-api",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": true,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 66492703,
+                "asset_type": "Article",
+                "title": "",
+                "created": "2025-07-06T14:35:26Z"
+            },
+            "sort_order": 736,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43583744,
+            "title": "Exercise Files",
+            "created": "2024-05-01T14:55:33Z",
+            "description": "",
+            "title_cleaned": "exercise-files",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": true,
+            "asset": {
+                "_class": "asset",
+                "id": 56318968,
+                "asset_type": "Video",
+                "title": "exercise-files.mp4",
+                "created": "2024-05-01T14:59:53Z"
+            },
+            "sort_order": 735,
+            "can_be_previewed": true
+        },
+        {
+            "_class": "chapter",
+            "id": 10912539,
+            "created": "2024-09-14T19:08:43Z",
+            "sort_order": 733,
+            "title": "Swift Fundamentals - Swift Basics",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 45848019,
+            "title": "Setting up your development environment (Xcode)",
+            "created": "2024-09-15T20:57:10Z",
+            "description": "",
+            "title_cleaned": "setting-up-your-development-environment-xcode",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59263025,
+                "asset_type": "Video",
+                "title": "xcode-playgrounds.mp4",
+                "created": "2024-09-15T20:57:32Z"
+            },
+            "sort_order": 732,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45832325,
+            "title": "Variables and Constants",
+            "created": "2024-09-14T21:27:09Z",
+            "description": "",
+            "title_cleaned": "variables-and-constants",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59244407,
+                "asset_type": "Video",
+                "title": "variables-and-constants.mp4",
+                "created": "2024-09-14T22:06:43Z"
+            },
+            "sort_order": 731,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45832347,
+            "title": "Operators and Expressions",
+            "created": "2024-09-14T21:28:08Z",
+            "description": "",
+            "title_cleaned": "operators-and-expressions",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59245285,
+                "asset_type": "Video",
+                "title": "operators-and-expressions.mp4",
+                "created": "2024-09-14T23:57:23Z"
+            },
+            "sort_order": 730,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45832351,
+            "title": "Strings and String Interpolation",
+            "created": "2024-09-14T21:28:22Z",
+            "description": "",
+            "title_cleaned": "strings-and-string-interpolation",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59245463,
+                "asset_type": "Video",
+                "title": "string-manipulation.mp4",
+                "created": "2024-09-15T00:24:14Z"
+            },
+            "sort_order": 729,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10912543,
+            "created": "2024-09-14T19:09:52Z",
+            "sort_order": 728,
+            "title": "Swift Fundamentals - Control Flow",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 45833631,
+            "title": "Conditional Statements",
+            "created": "2024-09-15T00:32:38Z",
+            "description": "",
+            "title_cleaned": "conditional-statements",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59259839,
+                "asset_type": "Video",
+                "title": "conditional-statements.mp4",
+                "created": "2024-09-15T17:50:14Z"
+            },
+            "sort_order": 727,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45833633,
+            "title": "Switch Statements",
+            "created": "2024-09-15T00:32:51Z",
+            "description": "",
+            "title_cleaned": "switch-statements",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59260091,
+                "asset_type": "Video",
+                "title": "switch-statements.mp4",
+                "created": "2024-09-15T18:01:45Z"
+            },
+            "sort_order": 726,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45833635,
+            "title": "Loops",
+            "created": "2024-09-15T00:33:03Z",
+            "description": "",
+            "title_cleaned": "loops",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59262929,
+                "asset_type": "Video",
+                "title": "loops.mp4",
+                "created": "2024-09-15T20:50:10Z"
+            },
+            "sort_order": 725,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10912657,
+            "created": "2024-09-14T20:05:14Z",
+            "sort_order": 724,
+            "title": "Swift Fundamentals - Functions and Closures",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 45858167,
+            "title": "Defining and Using Functions",
+            "created": "2024-09-16T13:38:35Z",
+            "description": "",
+            "title_cleaned": "defining-and-using-functions",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59276413,
+                "asset_type": "Video",
+                "title": "functions-in-swift.mp4",
+                "created": "2024-09-16T13:39:10Z"
+            },
+            "sort_order": 723,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45857587,
+            "title": "Closures",
+            "created": "2024-09-16T13:13:50Z",
+            "description": "",
+            "title_cleaned": "closures",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59277001,
+                "asset_type": "Video",
+                "title": "hello-closures.mp4",
+                "created": "2024-09-16T14:06:49Z"
+            },
+            "sort_order": 722,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10897821,
+            "created": "2024-09-10T21:48:47Z",
+            "sort_order": 719,
+            "title": "Swift Fundamentals - Optionals",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 45766445,
+            "title": "Nil-Coalescing Operator",
+            "created": "2024-09-10T21:49:20Z",
+            "description": "",
+            "title_cleaned": "nil-coalescing-operator",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156171,
+                "asset_type": "Video",
+                "title": "nil-coelscing-operator.mp4",
+                "created": "2024-09-10T21:49:59Z"
+            },
+            "sort_order": 718,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766455,
+            "title": "Optional Chaining",
+            "created": "2024-09-10T21:50:04Z",
+            "description": "",
+            "title_cleaned": "optional-chaining",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156183,
+                "asset_type": "Video",
+                "title": "optional-chaining.mp4",
+                "created": "2024-09-10T21:50:34Z"
+            },
+            "sort_order": 717,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766463,
+            "title": "Force Unwrapping",
+            "created": "2024-09-10T21:50:29Z",
+            "description": "",
+            "title_cleaned": "force-unwrapping",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156195,
+                "asset_type": "Video",
+                "title": "force-unwrapping.mp4",
+                "created": "2024-09-10T21:50:55Z"
+            },
+            "sort_order": 716,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766473,
+            "title": "Implicitly Unwrapped Optionals",
+            "created": "2024-09-10T21:51:04Z",
+            "description": "",
+            "title_cleaned": "implicitly-unwrapped-optionals",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156201,
+                "asset_type": "Video",
+                "title": "impl-unwrapped-optionals.mp4",
+                "created": "2024-09-10T21:51:38Z"
+            },
+            "sort_order": 715,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766485,
+            "title": "Optional Mapping and Flat Mapping",
+            "created": "2024-09-10T21:51:30Z",
+            "description": "",
+            "title_cleaned": "optional-mapping-and-flat-mapping",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156219,
+                "asset_type": "Video",
+                "title": "flat-mapping.mp4",
+                "created": "2024-09-10T21:52:08Z"
+            },
+            "sort_order": 714,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10897839,
+            "created": "2024-09-10T21:52:15Z",
+            "sort_order": 713,
+            "title": "Swift Fundamentals - Generics",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 45766499,
+            "title": "Associated Types",
+            "created": "2024-09-10T21:52:24Z",
+            "description": "",
+            "title_cleaned": "associated-types",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156233,
+                "asset_type": "Video",
+                "title": "associated-type-in-swift.mp4",
+                "created": "2024-09-10T21:52:59Z"
+            },
+            "sort_order": 712,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766505,
+            "title": "Generic Functions",
+            "created": "2024-09-10T21:52:51Z",
+            "description": "",
+            "title_cleaned": "generic-functions",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156239,
+                "asset_type": "Video",
+                "title": "generic-functions.mp4",
+                "created": "2024-09-10T21:53:17Z"
+            },
+            "sort_order": 711,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766513,
+            "title": "Generic Structs and Classes",
+            "created": "2024-09-10T21:53:20Z",
+            "description": "",
+            "title_cleaned": "generic-structs-and-classes",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156247,
+                "asset_type": "Video",
+                "title": "generic-structs-classes.mp4",
+                "created": "2024-09-10T21:53:46Z"
+            },
+            "sort_order": 710,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766521,
+            "title": "Constraints on Generic Types",
+            "created": "2024-09-10T21:53:45Z",
+            "description": "",
+            "title_cleaned": "constraints-on-generic-types",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156251,
+                "asset_type": "Video",
+                "title": "generic-constraints.mp4",
+                "created": "2024-09-10T21:54:16Z"
+            },
+            "sort_order": 709,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10897843,
+            "created": "2024-09-10T21:54:23Z",
+            "sort_order": 708,
+            "title": "Swift Fundamentals - Protocols",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 45766545,
+            "title": "Protocol Inheritance",
+            "created": "2024-09-10T21:54:40Z",
+            "description": "",
+            "title_cleaned": "protocol-inheritance",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156267,
+                "asset_type": "Video",
+                "title": "protocol-inheritence-swift.mp4",
+                "created": "2024-09-10T21:55:15Z"
+            },
+            "sort_order": 707,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766553,
+            "title": "Protocol Composition",
+            "created": "2024-09-10T21:55:08Z",
+            "description": "",
+            "title_cleaned": "protocol-composition",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156273,
+                "asset_type": "Video",
+                "title": "protocol-composition-swift.mp4",
+                "created": "2024-09-10T21:55:44Z"
+            },
+            "sort_order": 706,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766559,
+            "title": "Using Protocols as Types",
+            "created": "2024-09-10T21:55:44Z",
+            "description": "",
+            "title_cleaned": "using-protocols-as-types",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156275,
+                "asset_type": "Video",
+                "title": "protocol-as-types.mp4",
+                "created": "2024-09-10T21:56:11Z"
+            },
+            "sort_order": 705,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766565,
+            "title": "Protocol Extensions",
+            "created": "2024-09-10T21:56:12Z",
+            "description": "",
+            "title_cleaned": "protocol-extensions",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156279,
+                "asset_type": "Video",
+                "title": "protocol-extensions.mp4",
+                "created": "2024-09-10T21:56:37Z"
+            },
+            "sort_order": 704,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10897849,
+            "created": "2024-09-10T21:56:48Z",
+            "sort_order": 703,
+            "title": "Swift Fundamentals - Enumeration",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 45766577,
+            "title": "Raw Values",
+            "created": "2024-09-10T21:56:56Z",
+            "description": "",
+            "title_cleaned": "raw-values",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": true,
+            "asset": {
+                "_class": "asset",
+                "id": 59156295,
+                "asset_type": "Video",
+                "title": "raw-values.mp4",
+                "created": "2024-09-10T21:57:36Z"
+            },
+            "sort_order": 702,
+            "can_be_previewed": true
+        },
+        {
+            "_class": "lecture",
+            "id": 45766595,
+            "title": "Associated Values",
+            "created": "2024-09-10T21:57:54Z",
+            "description": "",
+            "title_cleaned": "associated-values",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156313,
+                "asset_type": "Video",
+                "title": "associated-values.mp4",
+                "created": "2024-09-10T21:58:31Z"
+            },
+            "sort_order": 701,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766601,
+            "title": "Nested Enums",
+            "created": "2024-09-10T21:58:22Z",
+            "description": "",
+            "title_cleaned": "nested-enums",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156321,
+                "asset_type": "Video",
+                "title": "nested-enums.mp4",
+                "created": "2024-09-10T21:58:53Z"
+            },
+            "sort_order": 700,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766609,
+            "title": "Enums with Protocol Conformance",
+            "created": "2024-09-10T21:58:58Z",
+            "description": "",
+            "title_cleaned": "enums-with-protocol-conformance",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156327,
+                "asset_type": "Video",
+                "title": "enum-protocol-conformance.mp4",
+                "created": "2024-09-10T21:59:25Z"
+            },
+            "sort_order": 699,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766617,
+            "title": "Enum with Static Functions",
+            "created": "2024-09-10T21:59:24Z",
+            "description": "",
+            "title_cleaned": "enum-with-static-functions",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156329,
+                "asset_type": "Video",
+                "title": "static-functions-in-enum.mp4",
+                "created": "2024-09-10T21:59:55Z"
+            },
+            "sort_order": 698,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 45766621,
+            "title": "Enums with Computed Properties",
+            "created": "2024-09-10T21:59:53Z",
+            "description": "",
+            "title_cleaned": "enums-with-computed-properties",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 59156333,
+                "asset_type": "Video",
+                "title": "computed-properties-enum.mp4",
+                "created": "2024-09-10T22:00:23Z"
+            },
+            "sort_order": 697,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10399460,
+            "created": "2024-04-30T01:07:00Z",
+            "sort_order": 696,
+            "title": "SwiftUI Fundamentals: Getting Started",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 43556410,
+            "title": "Hello SwiftUI",
+            "created": "2024-04-30T01:07:31Z",
+            "description": "",
+            "title_cleaned": "hello-swiftui",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": true,
+            "asset": {
+                "_class": "asset",
+                "id": 56282784,
+                "asset_type": "Video",
+                "title": "hello-swiftui.mp4",
+                "created": "2024-04-30T01:08:41Z"
+            },
+            "sort_order": 695,
+            "can_be_previewed": true
+        },
+        {
+            "_class": "lecture",
+            "id": 43556420,
+            "title": "Customizing Text and Combining Views Using Stacks",
+            "created": "2024-04-30T01:07:41Z",
+            "description": "",
+            "title_cleaned":
+                "customizing-text-and-combining-views-using-stacks",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": true,
+            "asset": {
+                "_class": "asset",
+                "id": 56282786,
+                "asset_type": "Video",
+                "title": "customizing-text-combine-views.mp4",
+                "created": "2024-04-30T01:08:49Z"
+            },
+            "sort_order": 694,
+            "can_be_previewed": true
+        },
+        {
+            "_class": "lecture",
+            "id": 43556424,
+            "title": "Displaying Images",
+            "created": "2024-04-30T01:07:49Z",
+            "description": "",
+            "title_cleaned": "displaying-images",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282794,
+                "asset_type": "Video",
+                "title": "displaying-images.mp4",
+                "created": "2024-04-30T01:09:33Z"
+            },
+            "sort_order": 693,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10399476,
+            "created": "2024-04-30T01:10:23Z",
+            "sort_order": 692,
+            "title": "SwiftUI Fundamentals: Building List and Navigation",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 43556454,
+            "title": "Displaying Hikes in a SwiftUI List",
+            "created": "2024-04-30T01:10:35Z",
+            "description": "",
+            "title_cleaned": "displaying-hikes-in-a-swiftui-list",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282828,
+                "asset_type": "Video",
+                "title": "displaying-hikes-in-swiftui-list.mp4",
+                "created": "2024-04-30T01:11:12Z"
+            },
+            "sort_order": 691,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556462,
+            "title": "Adding Navigation",
+            "created": "2024-04-30T01:11:01Z",
+            "description": "",
+            "title_cleaned": "adding-navigation",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282840,
+                "asset_type": "Video",
+                "title": "hiking-adding-navigation.mp4",
+                "created": "2024-04-30T01:12:06Z"
+            },
+            "sort_order": 690,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556464,
+            "title": "Implementing Hike Detail Screen",
+            "created": "2024-04-30T01:11:10Z",
+            "description": "",
+            "title_cleaned": "implementing-hike-detail-screen",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282838,
+                "asset_type": "Video",
+                "title": "hike-detail-screen.mp4",
+                "created": "2024-04-30T01:12:06Z"
+            },
+            "sort_order": 689,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556470,
+            "title": "Adding Tap and Zooming Animation",
+            "created": "2024-04-30T01:11:21Z",
+            "description": "",
+            "title_cleaned": "adding-tap-and-zooming-animation",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282842,
+                "asset_type": "Video",
+                "title": "hike-adding-animation.mp4",
+                "created": "2024-04-30T01:12:14Z"
+            },
+            "sort_order": 688,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10399490,
+            "created": "2024-04-30T01:13:32Z",
+            "sort_order": 687,
+            "title": "SwiftUI Fundamentals: Understanding State and Binding",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 43556492,
+            "title": "Introduction to @State",
+            "created": "2024-04-30T01:13:41Z",
+            "description": "",
+            "title_cleaned": "introduction-to-state",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282874,
+                "asset_type": "Video",
+                "title": "introduction-to-state.mp4",
+                "created": "2024-04-30T01:14:09Z"
+            },
+            "sort_order": 686,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556496,
+            "title": "More Examples of @State",
+            "created": "2024-04-30T01:14:10Z",
+            "description": "",
+            "title_cleaned": "more-examples-of-state",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282878,
+                "asset_type": "Video",
+                "title": "example-of-state.mp4",
+                "created": "2024-04-30T01:15:31Z"
+            },
+            "sort_order": 685,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556500,
+            "title": "List and SwiftUI",
+            "created": "2024-04-30T01:14:16Z",
+            "description": "",
+            "title_cleaned": "list-and-swiftui",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282882,
+                "asset_type": "Video",
+                "title": "swiftui-and-list.mp4",
+                "created": "2024-04-30T01:15:42Z"
+            },
+            "sort_order": 684,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556502,
+            "title": "Filtering List Using Searchable",
+            "created": "2024-04-30T01:14:29Z",
+            "description": "",
+            "title_cleaned": "filtering-list-using-searchable",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282892,
+                "asset_type": "Video",
+                "title": "searching-in-list.mp4",
+                "created": "2024-04-30T01:16:06Z"
+            },
+            "sort_order": 683,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556504,
+            "title": "Understanding and Implementing @Binding",
+            "created": "2024-04-30T01:14:40Z",
+            "description": "",
+            "title_cleaned": "understanding-and-implementing-binding",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282896,
+                "asset_type": "Video",
+                "title": "understanding-binding.mp4",
+                "created": "2024-04-30T01:16:22Z"
+            },
+            "sort_order": 682,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556508,
+            "title": "Understanding @EnvironmentObject (Pre iOS 17)",
+            "created": "2024-04-30T01:14:57Z",
+            "description": "",
+            "title_cleaned": "understanding-environmentobject-pre-ios-17",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282900,
+                "asset_type": "Video",
+                "title": "environment-object-pre-ios17.mp4",
+                "created": "2024-04-30T01:16:38Z"
+            },
+            "sort_order": 681,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556512,
+            "title": "Using @Environment",
+            "created": "2024-04-30T01:15:06Z",
+            "description": "",
+            "title_cleaned": "using-environment",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282906,
+                "asset_type": "Video",
+                "title": "environment-object-ios17-and-above.mp4",
+                "created": "2024-04-30T01:16:48Z"
+            },
+            "sort_order": 680,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10399506,
+            "created": "2024-04-30T01:19:25Z",
+            "sort_order": 679,
+            "title":
+                "SwiftUI Fundamentals: Implementing Weather App " "Using Web API and MV Pattern",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 43556542,
+            "title": "What we will be building?",
+            "created": "2024-04-30T01:19:38Z",
+            "description": "",
+            "title_cleaned": "what-we-will-be-building",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282980,
+                "asset_type": "Video",
+                "title": "weathermv-what-we-building.mp4",
+                "created": "2024-04-30T01:20:06Z"
+            },
+            "sort_order": 678,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556550,
+            "title": "Register with OpenWeatherMap Service",
+            "created": "2024-04-30T01:20:06Z",
+            "description": "",
+            "title_cleaned": "register-with-openweathermap-service",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282988,
+                "asset_type": "Video",
+                "title": "weather-mv-register-openweathermap.mp4",
+                "created": "2024-04-30T01:20:37Z"
+            },
+            "sort_order": 677,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556554,
+            "title": "Implementing Client Models or Data Transfer Objects",
+            "created": "2024-04-30T01:20:30Z",
+            "description": "",
+            "title_cleaned":
+                "implementing-client-models-or-data-transfer-objects",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56282994,
+                "asset_type": "Video",
+                "title": "weather-mv-implement-clientmodels-dto.mp4",
+                "created": "2024-04-30T01:21:00Z"
+            },
+            "sort_order": 676,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556558,
+            "title": "Implementing Endpoints",
+            "created": "2024-04-30T01:20:55Z",
+            "description": "",
+            "title_cleaned": "implementing-endpoints",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283008,
+                "asset_type": "Video",
+                "title": "weathermv-apiendpoint.mp4",
+                "created": "2024-04-30T01:21:48Z"
+            },
+            "sort_order": 675,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556562,
+            "title": "Implementing GeocodingClient",
+            "created": "2024-04-30T01:21:06Z",
+            "description": "",
+            "title_cleaned": "implementing-geocodingclient",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283016,
+                "asset_type": "Video",
+                "title": "weathermv-geocoding-client.mp4",
+                "created": "2024-04-30T01:22:15Z"
+            },
+            "sort_order": 674,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556568,
+            "title": "Implementing WeatherClient",
+            "created": "2024-04-30T01:21:15Z",
+            "description": "",
+            "title_cleaned": "implementing-weatherclient",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283018,
+                "asset_type": "Video",
+                "title": "weathermv-weatherclient.mp4",
+                "created": "2024-04-30T01:22:21Z"
+            },
+            "sort_order": 673,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556570,
+            "title": "Refactoring and Displaying Weather on the Screen",
+            "created": "2024-04-30T01:21:27Z",
+            "description": "",
+            "title_cleaned": "refactoring-and-displaying-weather-on-the-screen",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283022,
+                "asset_type": "Video",
+                "title": "weathermv-refactor-display.mp4",
+                "created": "2024-04-30T01:22:41Z"
+            },
+            "sort_order": 672,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10399526,
+            "created": "2024-04-30T01:27:49Z",
+            "sort_order": 671,
+            "title": "MV Pattern: Getting Started",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 43556654,
+            "title": "Understanding MVVM Pattern",
+            "created": "2024-04-30T01:28:08Z",
+            "description": "",
+            "title_cleaned": "understanding-mvvm-pattern",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283110,
+                "asset_type": "Video",
+                "title": "what-is-mvvm.mp4",
+                "created": "2024-04-30T01:28:28Z"
+            },
+            "sort_order": 670,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556662,
+            "title": "MVVM in WPF vs SwiftUI",
+            "created": "2024-04-30T01:28:43Z",
+            "description": "",
+            "title_cleaned": "mvvm-in-wpf-vs-swiftui",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283118,
+                "asset_type": "Video",
+                "title": "wpf-vs-swiftui.mp4",
+                "created": "2024-04-30T01:28:56Z"
+            },
+            "sort_order": 669,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556668,
+            "title": "Limitations of MVVM in SwiftUI",
+            "created": "2024-04-30T01:29:09Z",
+            "description": "",
+            "title_cleaned": "limitations-of-mvvm-in-swiftui",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283142,
+                "asset_type": "Video",
+                "title": "limitations-mvvm.mp4",
+                "created": "2024-04-30T01:29:55Z"
+            },
+            "sort_order": 668,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556678,
+            "title": "Resources",
+            "created": "2024-04-30T01:29:35Z",
+            "description": "",
+            "title_cleaned": "resources",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": true,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283132,
+                "asset_type": "Article",
+                "title": "",
+                "created": "2024-04-30T01:29:41Z"
+            },
+            "sort_order": 667,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556688,
+            "title":
+                "Consuming JSON and Displaying Products on Screen " "Using MVVM",
+            "created": "2024-04-30T01:29:50Z",
+            "description": "",
+            "title_cleaned":
+                "consuming-json-and-displaying-products-on-" "screen-using-mvvm",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283164,
+                "asset_type": "Video",
+                "title": "consume-json-mvvm.mp4",
+                "created": "2024-04-30T01:30:59Z"
+            },
+            "sort_order": 666,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556692,
+            "title":
+                "Consuming JSON and Displaying Products on Screen " "Using MV Pattern",
+            "created": "2024-04-30T01:29:55Z",
+            "description": "",
+            "title_cleaned":
+                "consuming-json-and-displaying-products-on-" "screen-using-mv-pattern",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283190,
+                "asset_type": "Video",
+                "title": "consuming-json-displaying-data-mv-pattern.mp4",
+                "created": "2024-04-30T01:31:32Z"
+            },
+            "sort_order": 665,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10399530,
+            "created": "2024-04-30T01:32:01Z",
+            "sort_order": 664,
+            "title": "MV Pattern: Validation",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 43556718,
+            "title": "Simple Form Validation",
+            "created": "2024-04-30T01:32:12Z",
+            "description": "",
+            "title_cleaned": "simple-form-validation",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283220,
+                "asset_type": "Video",
+                "title": "simple-validation.mp4",
+                "created": "2024-04-30T01:34:31Z"
+            },
+            "sort_order": 663,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556720,
+            "title": "Form Validation with Error Messages and LoginFormError",
+            "created": "2024-04-30T01:32:16Z",
+            "description": "",
+            "title_cleaned":
+                "form-validation-with-error-messages-and-loginformerror",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283228,
+                "asset_type": "Video",
+                "title": "validation-login-form-error.mp4",
+                "created": "2024-04-30T01:34:55Z"
+            },
+            "sort_order": 662,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556724,
+            "title": "Form Validation with View Model",
+            "created": "2024-04-30T01:32:23Z",
+            "description": "",
+            "title_cleaned": "form-validation-with-view-model",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283230,
+                "asset_type": "Video",
+                "title": "validation-view-model.mp4",
+                "created": "2024-04-30T01:34:58Z"
+            },
+            "sort_order": 661,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556728,
+            "title": "Form Validation with Summary Messages",
+            "created": "2024-04-30T01:32:29Z",
+            "description": "",
+            "title_cleaned": "form-validation-with-summary-messages",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283236,
+                "asset_type": "Video",
+                "title": "validationsummaryerror.mp4",
+                "created": "2024-04-30T01:35:13Z"
+            },
+            "sort_order": 660,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10399554,
+            "created": "2024-04-30T01:41:49Z",
+            "sort_order": 659,
+            "title":
+                "MV Pattern: Coffee Order App - Getting Started and " "Displaying Orders",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 43556872,
+            "title": "What we will be building?",
+            "created": "2024-04-30T01:41:56Z",
+            "description": "",
+            "title_cleaned": "what-we-will-be-building",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283340,
+                "asset_type": "Video",
+                "title": "coffee-app-what-we-building.mp4",
+                "created": "2024-04-30T01:43:12Z"
+            },
+            "sort_order": 658,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556874,
+            "title": "Understanding the App Architecture",
+            "created": "2024-04-30T01:42:03Z",
+            "description": "",
+            "title_cleaned": "understanding-the-app-architecture",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283338,
+                "asset_type": "Video",
+                "title": "understanding-the-architecture-coffee-app.mp4",
+                "created": "2024-04-30T01:43:11Z"
+            },
+            "sort_order": 657,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556876,
+            "title": "Tour of the Server",
+            "created": "2024-04-30T01:42:09Z",
+            "description": "",
+            "title_cleaned": "tour-of-the-server",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283348,
+                "asset_type": "Video",
+                "title": "tour-of-the-server.mp4",
+                "created": "2024-04-30T01:43:31Z"
+            },
+            "sort_order": 656,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556878,
+            "title": "Resource: TEST Server Endpoints",
+            "created": "2024-04-30T01:42:15Z",
+            "description": "",
+            "title_cleaned": "resource-test-server-endpoints",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": true,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283352,
+                "asset_type": "Article",
+                "title": "",
+                "created": "2024-04-30T01:43:55Z"
+            },
+            "sort_order": 655,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556880,
+            "title": "Resource: PROD Server Endpoints",
+            "created": "2024-04-30T01:42:22Z",
+            "description": "",
+            "title_cleaned": "resource-prod-server-endpoints",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": true,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283350,
+                "asset_type": "Article",
+                "title": "",
+                "created": "2024-04-30T01:43:54Z"
+            },
+            "sort_order": 654,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556884,
+            "title": "Implementing Webservice and Order Model",
+            "created": "2024-04-30T01:42:28Z",
+            "description": "",
+            "title_cleaned": "implementing-webservice-and-order-model",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283364,
+                "asset_type": "Video",
+                "title": "coffee-get-all-orders.mp4",
+                "created": "2024-04-30T01:44:34Z"
+            },
+            "sort_order": 653,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556886,
+            "title": "Implementing CoffeeModel Aggregate Root",
+            "created": "2024-04-30T01:42:34Z",
+            "description": "",
+            "title_cleaned": "implementing-coffeemodel-aggregate-root",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283366,
+                "asset_type": "Video",
+                "title": "coffee-impl-coffeemodel.mp4",
+                "created": "2024-04-30T01:44:37Z"
+            },
+            "sort_order": 652,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556888,
+            "title": "Displaying All Coffee Orders",
+            "created": "2024-04-30T01:42:40Z",
+            "description": "",
+            "title_cleaned": "displaying-all-coffee-orders",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283370,
+                "asset_type": "Video",
+                "title": "coffee-populate-orders-on-screen.mp4",
+                "created": "2024-04-30T01:44:57Z"
+            },
+            "sort_order": 651,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10399560,
+            "created": "2024-04-30T01:45:50Z",
+            "sort_order": 650,
+            "title":
+                "MV Pattern: Coffee Order App - End to End Testing " "and Adding New Coffee Orders",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 43556906,
+            "title": "Configuring App Environment for Testing",
+            "created": "2024-04-30T01:45:59Z",
+            "description": "",
+            "title_cleaned": "configuring-app-environment-for-testing",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283410,
+                "asset_type": "Video",
+                "title": "coffee-configure-app-environment-testing.mp4",
+                "created": "2024-04-30T01:47:15Z"
+            },
+            "sort_order": 649,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556908,
+            "title": "Writing End-to-End Testing for No Orders Found",
+            "created": "2024-04-30T01:46:05Z",
+            "description": "",
+            "title_cleaned": "writing-end-to-end-testing-for-no-orders-found",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283416,
+                "asset_type": "Video",
+                "title": "coffee-e2e-test-no-orders.mp4",
+                "created": "2024-04-30T01:47:26Z"
+            },
+            "sort_order": 648,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556910,
+            "title": "Implementing Webservice to Place an Order",
+            "created": "2024-04-30T01:46:11Z",
+            "description": "",
+            "title_cleaned": "implementing-webservice-to-place-an-order",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283418,
+                "asset_type": "Video",
+                "title": "coffee-impl-ws-place-order.mp4",
+                "created": "2024-04-30T01:47:28Z"
+            },
+            "sort_order": 647,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556912,
+            "title": "Implementing Add New Order View",
+            "created": "2024-04-30T01:46:18Z",
+            "description": "",
+            "title_cleaned": "implementing-add-new-order-view",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283422,
+                "asset_type": "Video",
+                "title": "coffee-impl-new-order-view.mp4",
+                "created": "2024-04-30T01:47:40Z"
+            },
+            "sort_order": 646,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556914,
+            "title": "Validating New Order",
+            "created": "2024-04-30T01:46:24Z",
+            "description": "",
+            "title_cleaned": "validating-new-order",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283436,
+                "asset_type": "Video",
+                "title": "coffee-validating-new-order.mp4",
+                "created": "2024-04-30T01:48:33Z"
+            },
+            "sort_order": 645,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556916,
+            "title": "Placing an Order",
+            "created": "2024-04-30T01:46:29Z",
+            "description": "",
+            "title_cleaned": "placing-an-order",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283434,
+                "asset_type": "Video",
+                "title": "coffee-placing-an-order.mp4",
+                "created": "2024-04-30T01:48:32Z"
+            },
+            "sort_order": 644,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43556918,
+            "title": "Writing End-to-End Test for Placing an Order",
+            "created": "2024-04-30T01:46:35Z",
+            "description": "",
+            "title_cleaned": "writing-end-to-end-test-for-placing-an-order",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56283440,
+                "asset_type": "Video",
+                "title": "coffee-test-place-order.mp4",
+                "created": "2024-04-30T01:48:40Z"
+            },
+            "sort_order": 643,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "chapter",
+            "id": 10399682,
+            "created": "2024-04-30T03:11:29Z",
+            "sort_order": 642,
+            "title":
+                "MV Pattern: Coffee Order App - Updating and " "Deleting Orders",
+            "description": "",
+            "is_published": true
+        },
+        {
+            "_class": "lecture",
+            "id": 43557236,
+            "title": "Implementing Delete Order",
+            "created": "2024-04-30T03:11:38Z",
+            "description": "",
+            "title_cleaned": "implementing-delete-order",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56284168,
+                "asset_type": "Video",
+                "title": "coffee-delete-order.mp4",
+                "created": "2024-04-30T03:12:48Z"
+            },
+            "sort_order": 641,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43557238,
+            "title": "Writing End-to-End Test for Deleting an Order",
+            "created": "2024-04-30T03:11:45Z",
+            "description": "",
+            "title_cleaned": "writing-end-to-end-test-for-deleting-an-order",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56284172,
+                "asset_type": "Video",
+                "title": "coffee-e2e-delete-order.mp4",
+                "created": "2024-04-30T03:12:55Z"
+            },
+            "sort_order": 640,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43557240,
+            "title": "Implementing Update Order Webservice and CoffeeModel",
+            "created": "2024-04-30T03:11:52Z",
+            "description": "",
+            "title_cleaned":
+                "implementing-update-order-webservice-and-coffeemodel",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56284178,
+                "asset_type": "Video",
+                "title": "coffee-updating-order-webservice.mp4",
+                "created": "2024-04-30T03:13:09Z"
+            },
+            "sort_order": 639,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43557244,
+            "title": "Implementing OrderDetailView",
+            "created": "2024-04-30T03:12:00Z",
+            "description": "",
+            "title_cleaned": "implementing-orderdetailview",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56284180,
+                "asset_type": "Video",
+                "title": "coffee-impl-order-detail-view.mp4",
+                "created": "2024-04-30T03:13:31Z"
+            },
+            "sort_order": 638,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43557246,
+            "title": "Implementing Update Order User Interface",
+            "created": "2024-04-30T03:12:06Z",
+            "description": "",
+            "title_cleaned": "implementing-update-order-user-interface",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56284186,
+                "asset_type": "Video",
+                "title": "coffee-edit-order.mp4",
+                "created": "2024-04-30T03:14:03Z"
+            },
+            "sort_order": 637,
+            "can_be_previewed": false
+        },
+        {
+            "_class": "lecture",
+            "id": 43557250,
+            "title": "Writing End-to-End Test for Updating an Existing Order",
+            "created": "2024-04-30T03:12:12Z",
+            "description": "",
+            "title_cleaned":
+                "writing-end-to-end-test-for-updating-an-existing-order",
+            "is_published": true,
+            "transcript": "",
+            "is_downloadable": false,
+            "is_free": false,
+            "asset": {
+                "_class": "asset",
+                "id": 56284198,
+                "asset_type": "Video",
+                "title": "coffee-e2e-test-updating-order.mp4",
+                "created": "2024-04-30T03:14:36Z"
+            },
+            "sort_order": 636,
+            "can_be_previewed": false
+        }
+    ]
+}

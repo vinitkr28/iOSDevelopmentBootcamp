@@ -25,8 +25,8 @@ private struct SectionGroup: Identifiable {
         SectionGroup(title: "SwiftUI Apps", icon: "iphone", color: .blue, ids: 11...20),
         SectionGroup(title: "Combine", icon: "arrow.triangle.merge", color: .purple, ids: 21...28),
         SectionGroup(title: "Core Data", icon: "externaldrive.fill", color: .green, ids: 29...38),
-        SectionGroup(title: "SwiftData", icon: "cylinder.split.1x2.fill", color: .pink, ids: 39...41),
-        SectionGroup(title: "More", icon: "ellipsis.circle.fill", color: .gray, ids: 42...Int.max),
+        SectionGroup(title: "SwiftData", icon: "cylinder.split.1x2.fill", color: .pink, ids: 39...43),
+        SectionGroup(title: "More", icon: "ellipsis.circle.fill", color: .gray, ids: 44...Int.max),
     ]
 }
 
@@ -147,6 +147,10 @@ struct SectionsScreen: View {
                 .modelContainer(for: [Section39Movie.self])
         case "41.":
             S41ContentView(section: section)
+        case "42.":
+            S42ContentView(section: section)
+        case "43.":
+            S43ContentView(section: section)
         default:
             SectionNotFoundView(section: section)
         }
