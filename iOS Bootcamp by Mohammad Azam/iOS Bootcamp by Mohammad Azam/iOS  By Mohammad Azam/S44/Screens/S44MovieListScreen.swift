@@ -16,6 +16,16 @@ enum SheetsS44: Identifiable {
     }
 }
 
+// Section 44: SwiftData: Presisting Genre and Performing Filters Based by Genre
+// 236. Filtering Movies and Presisting State of the Filters
+struct FilterSelectionConfig {
+    var movieTitle: String = ""
+    var numberOfReviews: Int?
+    var numberOfActors: Int?
+    var genre: Genre = .action
+    var filter: FilterOptionS44 = .none
+}
+
 struct S44MovieListScreen: View {
 
     @Environment(\.modelContext) private var context
@@ -27,6 +37,7 @@ struct S44MovieListScreen: View {
     @State private var actorName: String = ""
     @State private var activeSheet: SheetsS44?
     
+//    @State private var filterDelectionConfig = FilterSelectionConfig()
     @State private var filterOption: FilterOptionS44 = .none
     
     
@@ -99,6 +110,7 @@ struct S44MovieListScreen: View {
             case .showFilter:
                 NavigationStack{
                     S44FilterSelectionScreen(filterOption: $filterOption)
+//                    S44FilterSelectionScreen(FilterSelectionConfig: $filterDelectionConfig)
                 }
             }
             

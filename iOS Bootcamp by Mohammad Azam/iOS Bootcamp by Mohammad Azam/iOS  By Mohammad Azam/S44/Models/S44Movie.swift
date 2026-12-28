@@ -13,6 +13,11 @@ final class S44Movie {
     var title: String
     var year: Int
     var genre: Genre
+//    var genreId: Int
+    
+//    var genre: Genre {
+//        Genre(rawValue: genreId)!
+//    }
     
     @Transient var reviewsCount: Int {
         reviews.count
@@ -33,5 +38,6 @@ final class S44Movie {
         self.title = title
         self.year = year
         self.genre = genre
+//        self.genreId = genre.id
     }
 }

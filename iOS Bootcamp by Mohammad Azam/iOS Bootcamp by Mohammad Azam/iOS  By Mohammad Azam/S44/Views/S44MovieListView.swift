@@ -41,6 +41,7 @@ struct S44MovieListView: View {
             }
         case .genre(let genre):
             if let genre {
+//                _movies = Query(filter: #Predicate<S44Movie>{ $0.genreId == genre.id })
                 _movies = Query(filter: #Predicate<S44Movie>{ $0.genre == genre })
             } else {
                 _movies = Query()

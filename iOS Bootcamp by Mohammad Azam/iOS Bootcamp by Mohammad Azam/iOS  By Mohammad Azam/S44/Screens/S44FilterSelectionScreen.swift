@@ -28,6 +28,9 @@ struct S44FilterSelectionScreen: View {
     
     @Binding var filterOption: FilterOptionS44
     
+//    @Binding var filterSelectionConfig: FilterSelectionConfig
+    //Now all the places we need to use this
+    
     /*
     init(filterOption: Binding<FilterOption>) {
         _filterOption = filterOption
@@ -61,6 +64,7 @@ struct S44FilterSelectionScreen: View {
             
             SwiftUI.Section("Filter by title"){
                 TextField("Movie title", text: $movieTitle)
+//                TextField("Movie title", text: $filterSelectionConfig.movieTitle)
                 Button("Search") {
                     if !movieTitle.isEmptyOrWhitespace {
                         filterOption = .title(movieTitle)
@@ -73,6 +77,7 @@ struct S44FilterSelectionScreen: View {
             
             SwiftUI.Section("Filter by review count"){
                 TextField("Number of reviews", value: $numberOfReviews, format: .number).keyboardType(.numberPad)
+//                TextField("Number of reviews", value: $$filterSelectionConfig.numberOfReviews, format: .number).keyboardType(.numberPad)
                 Button("Search") {
 //                    filterOption = .reviewsCount(numberOfReviews ?? 1)
                     filterOption = .reviewsCount(numberOfReviews)
