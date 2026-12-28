@@ -7,6 +7,7 @@
 
 import SwiftUI
 import Combine
+import SwiftData
 
 @main
 struct iOS_Bootcamp_by_Mohammad_AzamApp: App {
