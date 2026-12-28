@@ -1,8 +1,16 @@
 import Foundation
 import SwiftData
 
+
+typealias S43Movie = MovieSchemaV2.S43Movie
+
+
+/*
+ 
+
 @Model
 final class S43Movie {
+    
     var title: String
     var year: Int
     
@@ -20,12 +28,10 @@ final class S43Movie {
     @Relationship(deleteRule: .noAction, inverse: \S43Actor.movies)
     var actors:[S43Actor] = []
     
-//    @Relationship(deleteRule: .nullify, inverse: \S43Actor.movies)
-//    var actors:[S42Actor] = []
-    
 
     init(title: String, year: Int) {
         self.title = title
         self.year = year
     }
 }
+ */
